@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T02:30:08Z",
+ "generated": "2026-11-29T00:00:27Z",
  "games": {
   "1022600248": {
    "date": "2026-08-12",
@@ -3372,6 +3372,138 @@
    "pickName": "Vassell",
    "pickHit": 0,
    "actualBoardRank": 7
+  },
+  "0022600064": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "MIA@NYK",
+   "actualPlayerId": 202691,
+   "actualName": "K. Thompson",
+   "actualTeam": "MIA",
+   "pickPlayerId": 1628389,
+   "pickName": "Adebayo",
+   "pickHit": 0,
+   "actualBoardRank": 5
+  },
+  "0022600065": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "MIL@DET",
+   "actualPlayerId": 1631157,
+   "actualName": "R. Rollins",
+   "actualTeam": "MIL",
+   "pickPlayerId": 1641709,
+   "pickName": "Thompson",
+   "pickHit": 0,
+   "actualBoardRank": 7
+  },
+  "0022600066": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "PHI@IND",
+   "actualPlayerId": 1631230,
+   "actualName": "D. Barlow",
+   "actualTeam": "PHI",
+   "pickPlayerId": 1630178,
+   "pickName": "Maxey",
+   "pickHit": 0,
+   "actualBoardRank": null
+  },
+  "0022600067": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "BKN@TOR",
+   "actualPlayerId": 1630567,
+   "actualName": "S. Barnes",
+   "actualTeam": "TOR",
+   "pickPlayerId": 1630567,
+   "pickName": "Barnes",
+   "pickHit": 1,
+   "actualBoardRank": 1
+  },
+  "0022600068": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "ATL@BOS",
+   "actualPlayerId": 1642864,
+   "actualName": "H. Gonz\u00e1lez",
+   "actualTeam": "BOS",
+   "pickPlayerId": 1643412,
+   "pickName": "Flemings",
+   "pickHit": 0,
+   "actualBoardRank": 10
+  },
+  "0022600069": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "MEM@MIN",
+   "actualPlayerId": 1642377,
+   "actualName": "J. Wells",
+   "actualTeam": "MEM",
+   "pickPlayerId": 1630183,
+   "pickName": "McDaniels",
+   "pickHit": 0,
+   "actualBoardRank": 4
+  },
+  "0022600070": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "DAL@PHX",
+   "actualPlayerId": 1642345,
+   "actualName": "O. Ighodaro",
+   "actualTeam": "PHX",
+   "pickPlayerId": 1642843,
+   "pickName": "Flagg",
+   "pickHit": 0,
+   "actualBoardRank": 6
+  },
+  "0022600071": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "LAL@SAS",
+   "actualPlayerId": 1629029,
+   "actualName": "L. Don\u010di\u0107",
+   "actualTeam": "LAL",
+   "pickPlayerId": 1630170,
+   "pickName": "Vassell",
+   "pickHit": 0,
+   "actualBoardRank": 3
+  },
+  "0022600072": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "DEN@UTA",
+   "actualPlayerId": 203999,
+   "actualName": "N. Joki\u0107",
+   "actualTeam": "DEN",
+   "pickPlayerId": 1627750,
+   "pickName": "Murray",
+   "pickHit": 0,
+   "actualBoardRank": 6
+  },
+  "0022600073": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "NOP@LAC",
+   "actualPlayerId": 1629627,
+   "actualName": "Z. Williamson",
+   "actualTeam": "NOP",
+   "pickPlayerId": 1629627,
+   "pickName": "Williamson",
+   "pickHit": 1,
+   "actualBoardRank": 1
+  },
+  "0022600074": {
+   "date": "2026-11-27",
+   "league": "nba",
+   "matchup": "GSW@POR",
+   "actualPlayerId": 201950,
+   "actualName": "J. Holiday",
+   "actualTeam": "POR",
+   "pickPlayerId": 1641764,
+   "pickName": "Podziemski",
+   "pickHit": 0,
+   "actualBoardRank": null
   }
  }
 }

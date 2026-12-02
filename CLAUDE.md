@@ -14,6 +14,17 @@ activates late October 2026.
   `audit_slate.py` grades past slates into `data/audit_log.csv` (append-only).
   `lineups.py` pulls same-day OUT players (ESPN) + each team's last-game
   starting five (nba_api box scores) — the starters-only board (constraint #7).
+- `data/books/` — dated book-board snapshots (`book_{league}_{date}.json`), the
+  MARKET half the audit never captured. build_slate archives `app/public/dk.json`
+  here at build time (date-guarded) before the next paste overwrites it; these
+  are small, durable, and committed (not cache). audit_slate reads the matching
+  snapshot and attaches to each graded row: `book_odds` (book's price on our
+  pick → CLV), `actual_book_odds` + `actual_book_rank` (did the book cover whom
+  the model missed, and at what price → coverage), `book_board_size`. Mirrored
+  into audit.json as pickBookOdds/actualBookOdds/actualBookRank. Purpose: unlock
+  the market-anchoring backtest (model+book blend; prototyped, mechanism sound —
+  recovers off-board scorers the book listed) and CLV tracking once enough
+  dated boards accrue (~3-4 wks). Blank on dates with no pasted board (fail open).
 - `data/cache/` — play-by-play CSVs, ~1,500 files / 110MB. NOTE: these ARE
   tracked in git (the gitignore line was lost at some point) — do NOT
   `git rm --cached` them casually: a pull of that commit would delete the

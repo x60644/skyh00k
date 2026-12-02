@@ -50,6 +50,7 @@ from lineups import fetch_out_players, last_game_starters, name_key
 CACHE_DIR = "cache"
 OUT_PATH = os.path.join("..", "app", "public", "slate.json")
 DK_PATH = os.path.join("..", "app", "public", "dk.json")
+BOOKS_DIR = "books"   # dated book-board snapshots (data/books/) — the market half
 CAL_PATH = "calibration.json"   # audit-derived rank -> fair-odds table (data/)
 SLEEP_SECONDS = 0.8
 LEAGUE_IDS = {"nba": "00", "wnba": "10"}
@@ -202,6 +203,30 @@ def load_dk_board(date_str):
         except (ValueError, TypeError):
             continue
     return out
+
+
+def archive_book_board(league, date_str):
+    """Snapshot today's manual DK board (app/public/dk.json, playerId->odds) to
+    a dated, permanent file so the opening book prices survive dk.json being
+    overwritten on the next paste. This is the market half the audit never
+    captured — it's what later makes CLV tracking and the market-anchoring
+    backtest possible. Only archives when the snapshot's own date matches the
+    slate being built (never file a board under the wrong day). A missing or
+    mismatched board is normal — the user pastes one only some nights — so this
+    stays silent in that case rather than warning."""
+    try:
+        d = json.load(open(DK_PATH, encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return
+    if str(d.get("date")) != str(date_str) or not d.get("games"):
+        return
+    os.makedirs(BOOKS_DIR, exist_ok=True)
+    out_path = os.path.join(BOOKS_DIR, f"book_{league}_{date_str}.json")
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(d, f, ensure_ascii=False, indent=1)
+    n_prices = sum(len(v) for v in d["games"].values())
+    print(f"Captured book board -> {out_path} "
+          f"({len(d['games'])} game(s), {n_prices} price(s))")
 
 
 # ---------------- factor computation ----------------
@@ -930,6 +955,7 @@ def main():
 
     print(f"\nWrote {len(cards)} game cards -> {OUT_PATH}")
     print(f"Archived -> {archive}")
+    archive_book_board(league, date_str)   # preserve tonight's book board, if any
     for c in cards:
         tp = c["topPick"]
         extra = f", book {tp['bookOdds']} -> {tp['verdict']}" if tp["bookOdds"] else ""

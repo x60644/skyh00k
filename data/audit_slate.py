@@ -41,9 +41,63 @@ except ImportError:
 
 CACHE_DIR = "cache"
 LOG_PATH = "audit_log.csv"
+BOOKS_DIR = "books"   # dated book-board snapshots build_slate captures
+DK_PATH = os.path.join("..", "app", "public", "dk.json")
 SLEEP_SECONDS = 0.8
 TIMEOUT = 75
 RETRIES = 3
+
+# Canonical audit_log columns. The last three are the market half added once
+# book capture went live; a pre-book log is upgraded in place on the next run.
+LOG_COLUMNS = [
+    "date", "league", "game_id", "matchup",
+    "pick_name", "pick_player_id", "pick_fair", "pick_share", "book_odds",
+    "actual_name", "actual_player_id", "actual_team", "hit", "actual_board_rank",
+    "actual_book_odds", "actual_book_rank", "book_board_size",
+]
+
+
+def _implied(odds):
+    """American odds string -> implied probability, or None if unparseable."""
+    try:
+        v = float(str(odds).replace("+", "").strip())
+    except (ValueError, TypeError):
+        return None
+    return 100 / (v + 100) if v >= 0 else abs(v) / (abs(v) + 100)
+
+
+def load_book_board(league, date_str):
+    """{game_id: {personId:int -> odds:str}} for one date — the opening book
+    board, from the dated snapshot build_slate archived, or (fallback) the live
+    dk.json when its own date matches. {} if neither exists. The market half of
+    each graded game, used to attach the pick's price (CLV) and the actual
+    scorer's price + book rank (coverage)."""
+    src = os.path.join(BOOKS_DIR, f"book_{league}_{date_str}.json")
+    if not os.path.exists(src):
+        src = DK_PATH   # fall back to a still-current live snapshot
+    try:
+        d = json.load(open(src, encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    if str(d.get("date")) != str(date_str):
+        return {}
+    out = {}
+    for gid, board in (d.get("games") or {}).items():
+        try:
+            out[str(gid)] = {int(pid): str(o) for pid, o in board.items()}
+        except (ValueError, TypeError):
+            continue
+    return out
+
+
+def book_rank(board, pid):
+    """1-based rank of pid on a book board by implied prob (shortest price = 1),
+    or None if the book didn't list the player."""
+    probs = [(p, _implied(o)) for p, o in board.items()]
+    probs = sorted(((p, x) for p, x in probs if x is not None),
+                   key=lambda t: -t[1])
+    order = [p for p, _ in probs]
+    return order.index(pid) + 1 if pid in order else None
 
 
 def with_retry(label, fn):
@@ -114,6 +168,12 @@ def publish_audit_json(log):
     line can be settled against the actual first scorer, not just the model's
     top pick. Generated locally on a residential IP — same as slate.json."""
     out_path = os.path.join("..", "app", "public", "audit.json")
+    def _s(v):   # non-empty string or None
+        return str(v) if (pd.notna(v) and str(v).strip() != "") else None
+
+    def _i(v):   # int or None
+        return int(float(v)) if (pd.notna(v) and str(v).strip() != "") else None
+
     games = {}
     for _, r in log.iterrows():
         rank = r.get("actual_board_rank")
@@ -129,6 +189,10 @@ def publish_audit_json(log):
             "pickName": str(r["pick_name"]),
             "pickHit": int(r["hit"]),
             "actualBoardRank": int(rank) if has_rank else None,
+            # market half (None until book capture began logging this date)
+            "pickBookOdds": _s(r.get("book_odds")),
+            "actualBookOdds": _s(r.get("actual_book_odds")),
+            "actualBookRank": _i(r.get("actual_book_rank")),
         }
     payload = {
         "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -160,6 +224,12 @@ def main():
         prev = pd.read_csv(LOG_PATH, dtype={"game_id": str})
         already = set(prev["game_id"])
 
+    book_boards = load_book_board(args.league, date_str)
+    if book_boards:
+        n_prices = sum(len(b) for b in book_boards.values())
+        print(f"Book board snapshot: {len(book_boards)} game(s), {n_prices} price(s) "
+              f"— attaching CLV + coverage.")
+
     rows = []
     print(f"Auditing {args.league.upper()} {date_str} — {len(slate['games'])} game(s)\n")
     for g in slate["games"]:
@@ -190,31 +260,59 @@ def main():
         actual_rank = next((i + 1 for i, r in enumerate(ranked)
                             if r["playerId"] == actual["personId"]), None)
 
+        # Market half: the book's opening price on our pick (CLV) and on the
+        # actual first scorer + where it ranked them (did the book cover whom
+        # the model missed?). Blank when no board was captured for this date.
+        board = book_boards.get(gid, {})
+        pick_book = board.get(pick["playerId"], "")
+        actual_book = board.get(actual["personId"], "")
+        actual_book_rank = book_rank(board, actual["personId"]) if board else None
+
         mark = "HIT ✔" if hit else "miss"
+        book_note = ""
+        if board:
+            book_note = (f" | book: actual {actual_book or 'not listed'}"
+                         + (f" (book rank {actual_book_rank})" if actual_book_rank else ""))
         print(f"  {g['away']['tri']} @ {g['home']['tri']}: pick {pick['name']} "
               f"(fair {pick['fairOdds']}) | actual {actual['nameI']} ({actual['team']}) "
               f"-> {mark}" + (f" (actual was board rank {actual_rank})" if actual_rank else
-                              " (actual not on board)"))
+                              " (actual not on board)") + book_note)
 
         rows.append({
             "date": date_str, "league": args.league, "game_id": gid,
             "matchup": f"{g['away']['tri']}@{g['home']['tri']}",
             "pick_name": pick["name"], "pick_player_id": pick["playerId"],
             "pick_fair": pick["fairOdds"], "pick_share": pick["share"],
-            "book_odds": pick.get("bookOdds") or "",
+            "book_odds": pick.get("bookOdds") or pick_book or "",
             "actual_name": actual["nameI"], "actual_player_id": actual["personId"],
             "actual_team": actual["team"], "hit": hit,
             "actual_board_rank": actual_rank if actual_rank else "",
+            "actual_book_odds": actual_book or "",
+            "actual_book_rank": actual_book_rank if actual_book_rank else "",
+            "book_board_size": len(board) if board else "",
         })
 
     if rows:
-        df = pd.DataFrame(rows)
+        df = pd.DataFrame(rows)[LOG_COLUMNS]
+        # One-time schema upgrade: a pre-book log is missing the three market
+        # columns, so rewrite it once with blanks before appending (plain append
+        # would misalign the new columns against the old header).
+        if os.path.exists(LOG_PATH):
+            old = pd.read_csv(LOG_PATH, dtype={"game_id": str, "book_odds": str,
+                                               "actual_book_odds": str, "pick_fair": str})
+            if list(old.columns) != LOG_COLUMNS:
+                for c in LOG_COLUMNS:
+                    if c not in old.columns:
+                        old[c] = ""
+                old[LOG_COLUMNS].to_csv(LOG_PATH, index=False)
+                print("Upgraded audit_log.csv schema (added book columns).")
         header = not os.path.exists(LOG_PATH)
         df.to_csv(LOG_PATH, mode="a", header=header, index=False)
         print(f"\nAppended {len(rows)} row(s) -> {LOG_PATH}")
 
     if os.path.exists(LOG_PATH):
-        log = pd.read_csv(LOG_PATH, dtype={"game_id": str})
+        log = pd.read_csv(LOG_PATH, dtype={"game_id": str, "book_odds": str,
+                                           "actual_book_odds": str, "pick_fair": str})
         n, hits = len(log), int(log["hit"].sum())
         on_board = log["actual_board_rank"].notna() & (log["actual_board_rank"] != "")
         print("\n" + "=" * 52)
@@ -227,6 +325,17 @@ def main():
         implied = (100 / (implied + 100)).dropna()
         if len(implied):
             print(f"  Model's own expectation:  {implied.mean():.1%} per pick")
+        # book-coverage diagnostic, once any book boards have been captured
+        if "book_board_size" in log.columns:
+            have = log["book_board_size"].astype(str).str.strip()
+            have_book = (have != "") & (have.str.lower() != "nan")
+            nb = int(have_book.sum())
+            if nb:
+                ab = log.loc[have_book, "actual_book_rank"].astype(str).str.strip()
+                on_book = int(((ab != "") & (ab.str.lower() != "nan")).sum())
+                print(f"  Book boards captured:     {nb}/{n} games")
+                print(f"  Actual scorer on book:    {on_book}/{nb}  "
+                      f"({on_book / nb:.1%} — vs model on-board above)")
         print("=" * 52)
         print("Judge nothing before ~50 picks — variance owns small samples.")
         publish_audit_json(log)

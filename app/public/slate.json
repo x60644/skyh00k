@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T00:02:40Z",
+ "generated": "2026-12-03T02:31:41Z",
  "date": "2026-12-02",
  "league": "nba",
  "games": [
   {
    "id": "0022600327",
    "league": "nba",
-   "tipEt": "7:00 pm ET",
+   "tipEt": "Halftime            ",
    "home": {
     "tri": "DET",
     "name": "Detroit Pistons",
@@ -516,7 +516,7 @@
   {
    "id": "0022600328",
    "league": "nba",
-   "tipEt": "7:00 pm ET",
+   "tipEt": "3rd Qtr             ",
    "home": {
     "tri": "PHI",
     "name": "Philadelphia 76ers",
@@ -1035,7 +1035,7 @@
   {
    "id": "0022600329",
    "league": "nba",
-   "tipEt": "7:30 pm ET",
+   "tipEt": "2nd Qtr             ",
    "home": {
     "tri": "BOS",
     "name": "Boston Celtics",
@@ -1608,7 +1608,7 @@
   {
    "id": "0022600330",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "1st Qtr             ",
    "home": {
     "tri": "DAL",
     "name": "Dallas Mavericks",
@@ -2180,7 +2180,7 @@
   {
    "id": "0022600331",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "1st Qtr             ",
    "home": {
     "tri": "MIL",
     "name": "Milwaukee Bucks",
@@ -2220,8 +2220,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 4,
-      "fairOdds": "+1100"
+      "rank": 3,
+      "fairOdds": "+836"
      },
      {
       "playerId": 1629639,
@@ -2233,7 +2233,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 5,
+      "rank": 4,
       "fairOdds": "+1100"
      },
      {
@@ -2246,8 +2246,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 8,
-      "fairOdds": "+1728"
+      "rank": 7,
+      "fairOdds": "+1645"
      },
      {
       "playerId": 1631157,
@@ -2259,7 +2259,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 9,
+      "rank": 8,
       "fairOdds": "+1728"
      },
      {
@@ -2272,8 +2272,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 10,
-      "fairOdds": "+4708"
+      "rank": 9,
+      "fairOdds": "+1728"
      }
     ],
     "away": [
@@ -2291,19 +2291,6 @@
       "fairOdds": "+586"
      },
      {
-      "playerId": 1626157,
-      "name": "Towns",
-      "pos": "C-F",
-      "share": 10,
-      "fg": 45,
-      "att": 89,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 2,
-      "fairOdds": "+836"
-     },
-     {
       "playerId": 1629013,
       "name": "Shamet",
       "pos": "G",
@@ -2313,7 +2300,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 3,
+      "rank": 2,
       "fairOdds": "+836"
      },
      {
@@ -2326,8 +2313,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 6,
-      "fairOdds": "+1500"
+      "rank": 5,
+      "fairOdds": "+1100"
      },
      {
       "playerId": 1628384,
@@ -2339,8 +2326,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 7,
-      "fairOdds": "+1645"
+      "rank": 6,
+      "fairOdds": "+1500"
      }
     ]
    },
@@ -2762,7 +2749,7 @@
   {
    "id": "0022600332",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "1st Qtr             ",
    "home": {
     "tri": "NOP",
     "name": "New Orleans Pelicans",
@@ -3320,7 +3307,7 @@
   {
    "id": "0022600333",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "1st Qtr             ",
    "home": {
     "tri": "OKC",
     "name": "Oklahoma City Thunder",
@@ -3846,7 +3833,7 @@
   {
    "id": "0022600336",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "1st Qtr             ",
    "home": {
     "tri": "ATL",
     "name": "Atlanta Hawks",
@@ -4381,7 +4368,7 @@
   {
    "id": "0022600339",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "1st Qtr             ",
    "home": {
     "tri": "SAS",
     "name": "San Antonio Spurs",
@@ -4447,7 +4434,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 5,
+      "rank": 4,
       "fairOdds": "+1100"
      },
      {
@@ -4460,24 +4447,11 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 7,
-      "fairOdds": "+1645"
+      "rank": 6,
+      "fairOdds": "+1500"
      }
     ],
     "away": [
-     {
-      "playerId": 1630567,
-      "name": "Barnes",
-      "pos": "F-G",
-      "share": 20,
-      "fg": 52,
-      "att": 93,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 3,
-      "fairOdds": "+836"
-     },
      {
       "playerId": 1642266,
       "name": "Walter",
@@ -4488,8 +4462,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 4,
-      "fairOdds": "+1100"
+      "rank": 3,
+      "fairOdds": "+836"
      },
      {
       "playerId": 1627751,
@@ -4501,8 +4475,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 6,
-      "fairOdds": "+1500"
+      "rank": 5,
+      "fairOdds": "+1100"
      },
      {
       "playerId": 1643512,
@@ -4514,8 +4488,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 8,
-      "fairOdds": "+1728"
+      "rank": 7,
+      "fairOdds": "+1645"
      }
     ]
    },
@@ -4965,19 +4939,6 @@
       "fairOdds": "+586"
      },
      {
-      "playerId": 1630224,
-      "name": "Green",
-      "pos": "G",
-      "share": 20,
-      "fg": 46,
-      "att": 52,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 2,
-      "fairOdds": "+836"
-     },
-     {
       "playerId": 1628415,
       "name": "Brooks",
       "pos": "G-F",
@@ -4987,8 +4948,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 4,
-      "fairOdds": "+1100"
+      "rank": 3,
+      "fairOdds": "+836"
      },
      {
       "playerId": 1642345,
@@ -5000,8 +4961,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 7,
-      "fairOdds": "+1645"
+      "rank": 6,
+      "fairOdds": "+1500"
      },
      {
       "playerId": 1628970,
@@ -5013,8 +4974,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 10,
-      "fairOdds": "+4708"
+      "rank": 9,
+      "fairOdds": "+1728"
      }
     ],
     "away": [
@@ -5028,7 +4989,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 3,
+      "rank": 2,
       "fairOdds": "+836"
      },
      {
@@ -5041,7 +5002,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 5,
+      "rank": 4,
       "fairOdds": "+1100"
      },
      {
@@ -5054,8 +5015,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 6,
-      "fairOdds": "+1500"
+      "rank": 5,
+      "fairOdds": "+1100"
      },
      {
       "playerId": 1627734,
@@ -5067,8 +5028,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 8,
-      "fairOdds": "+1728"
+      "rank": 7,
+      "fairOdds": "+1645"
      },
      {
       "playerId": 1631099,
@@ -5080,7 +5041,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 9,
+      "rank": 8,
       "fairOdds": "+1728"
      }
     ]
@@ -5505,7 +5466,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 3,
+      "rank": 2,
       "fairOdds": "+836"
      },
      {
@@ -5518,7 +5479,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 5,
+      "rank": 4,
       "fairOdds": "+1100"
      },
      {
@@ -5531,21 +5492,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 7,
-      "fairOdds": "+1645"
-     },
-     {
-      "playerId": 1629060,
-      "name": "Hachimura",
-      "pos": "F",
-      "share": 10,
-      "fg": 44,
-      "att": 18,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 8,
-      "fairOdds": "+1728"
+      "rank": 6,
+      "fairOdds": "+1500"
      }
     ],
     "away": [
@@ -5563,19 +5511,6 @@
       "fairOdds": "+586"
      },
      {
-      "playerId": 203497,
-      "name": "Gobert",
-      "pos": "C",
-      "share": 10,
-      "fg": 59,
-      "att": 82,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 2,
-      "fairOdds": "+836"
-     },
-     {
       "playerId": 1630183,
       "name": "McDaniels",
       "pos": "F",
@@ -5585,8 +5520,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 4,
-      "fairOdds": "+1100"
+      "rank": 3,
+      "fairOdds": "+836"
      },
      {
       "playerId": 1630245,
@@ -5598,8 +5533,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 6,
-      "fairOdds": "+1500"
+      "rank": 5,
+      "fairOdds": "+1100"
      },
      {
       "playerId": 1630545,
@@ -5611,8 +5546,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 10,
-      "fairOdds": "+4708"
+      "rank": 8,
+      "fairOdds": "+1728"
      },
      {
       "playerId": 1630545,
@@ -5624,8 +5559,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 10,
-      "fairOdds": "+4708"
+      "rank": 8,
+      "fairOdds": "+1728"
      }
     ]
    },

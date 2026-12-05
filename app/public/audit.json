@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:30:15Z",
+ "generated": "2026-12-05T00:00:17Z",
  "games": {
   "1022600248": {
    "date": "2026-08-12",
@@ -4992,6 +4992,51 @@
    "pickName": "Kuminga",
    "pickHit": 0,
    "actualBoardRank": null,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600337": {
+   "date": "2026-12-03",
+   "league": "nba",
+   "matchup": "WAS@MIA",
+   "actualPlayerId": 1643407,
+   "actualName": "A. Dybantsa",
+   "actualTeam": "WAS",
+   "pickPlayerId": 1628389,
+   "pickName": "Adebayo",
+   "pickHit": 0,
+   "actualBoardRank": 9,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600338": {
+   "date": "2026-12-03",
+   "league": "nba",
+   "matchup": "CLE@CHI",
+   "actualPlayerId": 1627741,
+   "actualName": "B. Hield",
+   "actualTeam": "CHI",
+   "pickPlayerId": 1628386,
+   "pickName": "Allen",
+   "pickHit": 0,
+   "actualBoardRank": 3,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600340": {
+   "date": "2026-12-03",
+   "league": "nba",
+   "matchup": "UTA@POR",
+   "actualPlayerId": 1641739,
+   "actualName": "T. Camara",
+   "actualTeam": "POR",
+   "pickPlayerId": 1630166,
+   "pickName": "Avdija",
+   "pickHit": 0,
+   "actualBoardRank": 5,
    "pickBookOdds": null,
    "actualBookOdds": null,
    "actualBookRank": null

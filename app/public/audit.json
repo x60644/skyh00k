@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:30:08Z",
+ "generated": "2026-12-06T00:00:16Z",
  "games": {
   "1022600248": {
    "date": "2026-08-12",
@@ -5037,6 +5037,36 @@
    "pickName": "Avdija",
    "pickHit": 0,
    "actualBoardRank": 5,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022601202": {
+   "date": "2026-12-04",
+   "league": "nba",
+   "matchup": "PHI@ATL",
+   "actualPlayerId": 1630178,
+   "actualName": "T. Maxey",
+   "actualTeam": "PHI",
+   "pickPlayerId": 1630178,
+   "pickName": "Maxey",
+   "pickHit": 1,
+   "actualBoardRank": 1,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022601203": {
+   "date": "2026-12-04",
+   "league": "nba",
+   "matchup": "SAS@DAL",
+   "actualPlayerId": 1642264,
+   "actualName": "S. Castle",
+   "actualTeam": "SAS",
+   "pickPlayerId": 1630170,
+   "pickName": "Vassell",
+   "pickHit": 0,
+   "actualBoardRank": null,
    "pickBookOdds": null,
    "actualBookOdds": null,
    "actualBookRank": null

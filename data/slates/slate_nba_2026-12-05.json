@@ -1,0 +1,1089 @@
+{
+ "generated": "2026-12-06T00:02:00Z",
+ "date": "2026-12-05",
+ "league": "nba",
+ "games": [
+  {
+   "id": "0022601201",
+   "league": "nba",
+   "tipEt": "7:30 pm ET",
+   "home": {
+    "tri": "DET",
+    "name": "Detroit Pistons",
+    "teamId": 1610612765
+   },
+   "away": {
+    "tri": "BOS",
+    "name": "Boston Celtics",
+    "teamId": 1610612738
+   },
+   "tip": {
+    "homePlayer": "Duren",
+    "awayPlayer": "Queta",
+    "homeWinPct": 48
+   },
+   "topPick": {
+    "playerId": 1641709,
+    "name": "Thompson",
+    "pos": "G-F",
+    "side": "home",
+    "bookOdds": null,
+    "fairOdds": "+550",
+    "rank": 1,
+    "share": 20,
+    "verdict": null,
+    "why": "DET controls the jump 48% here and scores the game's first point in 49% of its games; Thompson takes 20% of its opening shots and makes 41% of his own first look."
+   },
+   "rosters": {
+    "home": [
+     {
+      "playerId": 1641709,
+      "name": "Thompson",
+      "pos": "G-F",
+      "share": 20,
+      "fg": 41,
+      "att": 78,
+      "thin": false,
+      "hot": true,
+      "out": false,
+      "rank": 1,
+      "fairOdds": "+550"
+     },
+     {
+      "playerId": 1642450,
+      "name": "Jenkins",
+      "pos": "G",
+      "share": 10,
+      "fg": 46,
+      "att": 68,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 2,
+      "fairOdds": "+890"
+     },
+     {
+      "playerId": 1629130,
+      "name": "Robinson",
+      "pos": "F",
+      "share": 0,
+      "fg": 42,
+      "att": 90,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 7,
+      "fairOdds": "+1683"
+     },
+     {
+      "playerId": 1628381,
+      "name": "Collins",
+      "pos": "F-C",
+      "share": 0,
+      "fg": 42,
+      "att": 19,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 9,
+      "fairOdds": "+1683"
+     },
+     {
+      "playerId": 1630198,
+      "name": "Joe",
+      "pos": "G",
+      "share": 0,
+      "fg": 55,
+      "att": 11,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 10,
+      "fairOdds": "+5108"
+     }
+    ],
+    "away": [
+     {
+      "playerId": 202331,
+      "name": "George",
+      "pos": "F",
+      "share": 10,
+      "fg": 61,
+      "att": 18,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 3,
+      "fairOdds": "+890"
+     },
+     {
+      "playerId": 1629674,
+      "name": "Queta",
+      "pos": "C",
+      "share": 0,
+      "fg": 66,
+      "att": 87,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 4,
+      "fairOdds": "+1161"
+     },
+     {
+      "playerId": 1641775,
+      "name": "Walsh",
+      "pos": "G",
+      "share": 10,
+      "fg": 45,
+      "att": 51,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 5,
+      "fairOdds": "+1161"
+     },
+     {
+      "playerId": 1628401,
+      "name": "White",
+      "pos": "G",
+      "share": 0,
+      "fg": 45,
+      "att": 92,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 6,
+      "fairOdds": "+1386"
+     },
+     {
+      "playerId": 1628369,
+      "name": "Tatum",
+      "pos": "F-G",
+      "share": 0,
+      "fg": 42,
+      "att": 36,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 8,
+      "fairOdds": "+1683"
+     }
+    ]
+   },
+   "profile": {
+    "home": {
+     "tri": "DET",
+     "games": 103,
+     "jumper": "Duren",
+     "jumperTipPct": 41,
+     "jumperTips": 68,
+     "teamTipPct": 41,
+     "firstShotPct": 47,
+     "firstScorePct": 49,
+     "firstAttFgPct": 55,
+     "fgaToFirstFg": 2.0,
+     "h2h": {
+      "w": 0,
+      "l": 3
+     }
+    },
+    "away": {
+     "tri": "BOS",
+     "games": 104,
+     "jumper": "Queta",
+     "jumperTipPct": 41,
+     "jumperTips": 91,
+     "teamTipPct": 45,
+     "firstShotPct": 44,
+     "firstScorePct": 54,
+     "firstAttFgPct": 43,
+     "fgaToFirstFg": 2.2,
+     "h2h": {
+      "w": 3,
+      "l": 0
+     }
+    }
+   },
+   "last10": {
+    "home": [
+     {
+      "date": "2026-12-02",
+      "opp": "MEM",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Edey",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-30",
+      "opp": "DEN",
+      "tip": null,
+      "firstShotUs": false,
+      "fb": "Collins",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "ORL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Bane",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-22",
+      "opp": "ATL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Johnson",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-18",
+      "opp": "NOP",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Huerter",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-17",
+      "opp": "SAS",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Vassell",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-14",
+      "opp": "MIA",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Thompson",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-12",
+      "opp": "WAS",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Jenkins",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-09",
+      "opp": "WAS",
+      "tip": false,
+      "firstShotUs": true,
+      "fb": "Collins",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-08",
+      "opp": "LAL",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Reaves",
+      "fbUs": false
+     }
+    ],
+    "away": [
+     {
+      "date": "2026-12-02",
+      "opp": "CHA",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Allen",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-30",
+      "opp": "DAL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Irving",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "SAS",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Wembanyama",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-22",
+      "opp": "GSW",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Green",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-21",
+      "opp": "SAC",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Pritchard",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-18",
+      "opp": "DEN",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Tatum",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-16",
+      "opp": "ORL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "George",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-15",
+      "opp": "DAL",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "George",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-11",
+      "opp": "TOR",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "White",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-10",
+      "opp": "PHI",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "George",
+      "fbUs": true
+     }
+    ]
+   },
+   "callouts": [
+    {
+     "tag": "IN",
+     "text": "A. Thompson takes 20% of DET first shots over the last 10 games"
+    },
+    {
+     "tag": "IN",
+     "text": "DET wins parsed opening tips at 41%, BOS at 45%"
+    },
+    {
+     "tag": "WATCH",
+     "text": "N. Queta has 7 second-chance first baskets — putback pathway"
+    }
+   ],
+   "badges": [
+    {
+     "player": "Thompson",
+     "items": [
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "3 second-chance first points",
+       "tier": ""
+      }
+     ]
+    },
+    {
+     "player": "Robinson",
+     "items": [
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "3 second-chance first points",
+       "tier": ""
+      }
+     ]
+    },
+    {
+     "player": "Duren",
+     "items": [
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "6 second-chance first points",
+       "tier": ""
+      }
+     ]
+    }
+   ],
+   "shots": {
+    "playerLabel": "Thompson L10",
+    "player": {
+     "makes": [
+      [
+       250,
+       416
+      ],
+      [
+       260,
+       411
+      ]
+     ],
+     "misses": [
+      [
+       268,
+       411
+      ],
+      [
+       220,
+       407
+      ]
+     ]
+    },
+    "team": {
+     "makes": [
+      [
+       250,
+       416
+      ],
+      [
+       479,
+       395
+      ],
+      [
+       162,
+       160
+      ],
+      [
+       260,
+       411
+      ],
+      [
+       287,
+       326
+      ],
+      [
+       485,
+       424
+      ],
+      [
+       243,
+       369
+      ],
+      [
+       262,
+       381
+      ],
+      [
+       13,
+       418
+      ],
+      [
+       21,
+       319
+      ]
+     ],
+     "misses": [
+      [
+       211,
+       316
+      ],
+      [
+       357,
+       395
+      ],
+      [
+       268,
+       411
+      ],
+      [
+       139,
+       178
+      ],
+      [
+       61,
+       242
+      ],
+      [
+       220,
+       407
+      ],
+      [
+       483,
+       371
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "0022601204",
+   "league": "nba",
+   "tipEt": "10:00 pm ET",
+   "home": {
+    "tri": "POR",
+    "name": "Portland Trail Blazers",
+    "teamId": 1610612757
+   },
+   "away": {
+    "tri": "MEM",
+    "name": "Memphis Grizzlies",
+    "teamId": 1610612763
+   },
+   "tip": {
+    "homePlayer": "Clingan",
+    "awayPlayer": "Edey",
+    "homeWinPct": 59
+   },
+   "topPick": {
+    "playerId": 1630166,
+    "name": "Avdija",
+    "pos": "F",
+    "side": "home",
+    "bookOdds": null,
+    "fairOdds": "+550",
+    "rank": 1,
+    "share": 20,
+    "verdict": null,
+    "why": "POR controls the jump 59% here and scores the game's first point in 44% of its games; Avdija takes 20% of its opening shots and makes 49% of his own first look."
+   },
+   "rosters": {
+    "home": [
+     {
+      "playerId": 1630166,
+      "name": "Avdija",
+      "pos": "F",
+      "share": 20,
+      "fg": 49,
+      "att": 84,
+      "thin": false,
+      "hot": true,
+      "out": false,
+      "rank": 1,
+      "fairOdds": "+550"
+     },
+     {
+      "playerId": 1641739,
+      "name": "Camara",
+      "pos": "F",
+      "share": 10,
+      "fg": 45,
+      "att": 103,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 2,
+      "fairOdds": "+890"
+     },
+     {
+      "playerId": 1642270,
+      "name": "Clingan",
+      "pos": "C",
+      "share": 10,
+      "fg": 45,
+      "att": 93,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 3,
+      "fairOdds": "+890"
+     },
+     {
+      "playerId": 1631321,
+      "name": "Cissoko",
+      "pos": "G",
+      "share": 0,
+      "fg": 36,
+      "att": 64,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 6,
+      "fairOdds": "+1386"
+     },
+     {
+      "playerId": 1629630,
+      "name": "Morant",
+      "pos": "G",
+      "share": 0,
+      "fg": 71,
+      "att": 7,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 9,
+      "fairOdds": "+1683"
+     }
+    ],
+    "away": [
+     {
+      "playerId": 1641744,
+      "name": "Edey",
+      "pos": "C",
+      "share": 10,
+      "fg": 67,
+      "att": 27,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 4,
+      "fairOdds": "+1161"
+     },
+     {
+      "playerId": 1642907,
+      "name": "Coward",
+      "pos": "G",
+      "share": 0,
+      "fg": 51,
+      "att": 79,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 5,
+      "fairOdds": "+1161"
+     },
+     {
+      "playerId": 1642377,
+      "name": "Wells",
+      "pos": "F",
+      "share": 0,
+      "fg": 51,
+      "att": 90,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 7,
+      "fairOdds": "+1683"
+     },
+     {
+      "playerId": 1629660,
+      "name": "Jerome",
+      "pos": "G-F",
+      "share": 0,
+      "fg": 42,
+      "att": 33,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 8,
+      "fairOdds": "+1683"
+     },
+     {
+      "playerId": 1631200,
+      "name": "Murray",
+      "pos": "F",
+      "share": 0,
+      "fg": 44,
+      "att": 9,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 10,
+      "fairOdds": "+5108"
+     }
+    ]
+   },
+   "profile": {
+    "home": {
+     "tri": "POR",
+     "games": 104,
+     "jumper": "Clingan",
+     "jumperTipPct": 55,
+     "jumperTips": 98,
+     "teamTipPct": 56,
+     "firstShotPct": 55,
+     "firstScorePct": 44,
+     "firstAttFgPct": 37,
+     "fgaToFirstFg": 2.5,
+     "h2h": {
+      "w": 1,
+      "l": 0
+     }
+    },
+    "away": {
+     "tri": "MEM",
+     "games": 105,
+     "jumper": "Edey",
+     "jumperTipPct": 57,
+     "jumperTips": 28,
+     "teamTipPct": 39,
+     "firstShotPct": 42,
+     "firstScorePct": 43,
+     "firstAttFgPct": 43,
+     "fgaToFirstFg": 2.2,
+     "h2h": {
+      "w": 0,
+      "l": 1
+     }
+    }
+   },
+   "last10": {
+    "home": [
+     {
+      "date": "2026-12-03",
+      "opp": "UTA",
+      "tip": false,
+      "firstShotUs": true,
+      "fb": "Camara",
+      "fbUs": true
+     },
+     {
+      "date": "2026-12-01",
+      "opp": "MIN",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Kuminga",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "NOP",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Avdija",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-23",
+      "opp": "PHI",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Maxey",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-21",
+      "opp": "NYK",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Brunson",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-19",
+      "opp": "MIL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Lillard",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-17",
+      "opp": "MIN",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "McDaniels",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-16",
+      "opp": "MIN",
+      "tip": true,
+      "firstShotUs": false,
+      "fb": "McDaniels",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-11",
+      "opp": "OKC",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Mara",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-10",
+      "opp": "OKC",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Lillard",
+      "fbUs": true
+     }
+    ],
+    "away": [
+     {
+      "date": "2026-12-02",
+      "opp": "DET",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Edey",
+      "fbUs": true
+     },
+     {
+      "date": "2026-12-01",
+      "opp": "PHI",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "James",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "LAL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Kessler",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-23",
+      "opp": "CHA",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "White",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-21",
+      "opp": "MIN",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Dosunmu",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-19",
+      "opp": "GSW",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Wells",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-18",
+      "opp": "CLE",
+      "tip": false,
+      "firstShotUs": true,
+      "fb": "Boozer",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-16",
+      "opp": "WAS",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Edey",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-14",
+      "opp": "BKN",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Randle",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-11",
+      "opp": "DEN",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Braun",
+      "fbUs": false
+     }
+    ]
+   },
+   "callouts": [
+    {
+     "tag": "IN",
+     "text": "D. Avdija takes 20% of POR first shots over the last 10 games"
+    },
+    {
+     "tag": "IN",
+     "text": "POR wins parsed opening tips at 56%, MEM at 39%"
+    },
+    {
+     "tag": "WATCH",
+     "text": "D. Avdija has 6 second-chance first baskets — putback pathway"
+    }
+   ],
+   "badges": [
+    {
+     "player": "Lillard",
+     "items": [
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "3 second-chance first points",
+       "tier": ""
+      },
+      {
+       "icon": "🧊",
+       "label": "Cold Open",
+       "note": "<35% on own first shots",
+       "tier": "cold"
+      }
+     ]
+    },
+    {
+     "player": "Avdija",
+     "items": [
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "6 second-chance first points",
+       "tier": ""
+      }
+     ]
+    },
+    {
+     "player": "Clingan",
+     "items": [
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "4 second-chance first points",
+       "tier": ""
+      }
+     ]
+    }
+   ],
+   "shots": {
+    "playerLabel": "Avdija L10",
+    "player": {
+     "makes": [
+      [
+       256,
+       401
+      ],
+      [
+       257,
+       418
+      ],
+      [
+       239,
+       423
+      ]
+     ],
+     "misses": [
+      [
+       267,
+       404
+      ],
+      [
+       134,
+       194
+      ]
+     ]
+    },
+    "team": {
+     "makes": [
+      [
+       164,
+       267
+      ],
+      [
+       290,
+       401
+      ],
+      [
+       256,
+       401
+      ],
+      [
+       481,
+       395
+      ],
+      [
+       251,
+       410
+      ],
+      [
+       257,
+       418
+      ],
+      [
+       251,
+       418
+      ],
+      [
+       239,
+       423
+      ],
+      [
+       246,
+       426
+      ],
+      [
+       261,
+       406
+      ]
+     ],
+     "misses": [
+      [
+       267,
+       404
+      ],
+      [
+       411,
+       194
+      ],
+      [
+       414,
+       209
+      ],
+      [
+       134,
+       194
+      ],
+      [
+       447,
+       245
+      ],
+      [
+       19,
+       433
+      ],
+      [
+       227,
+       395
+      ],
+      [
+       249,
+       384
+      ],
+      [
+       165,
+       156
+      ],
+      [
+       76,
+       236
+      ],
+      [
+       374,
+       314
+      ],
+      [
+       17,
+       413
+      ],
+      [
+       258,
+       158
+      ],
+      [
+       103,
+       208
+      ],
+      [
+       358,
+       166
+      ],
+      [
+       136,
+       167
+      ],
+      [
+       80,
+       231
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

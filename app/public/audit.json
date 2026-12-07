@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:30:13Z",
+ "generated": "2026-12-07T00:13:06Z",
  "games": {
   "1022600248": {
    "date": "2026-08-12",
@@ -5067,6 +5067,36 @@
    "pickName": "Vassell",
    "pickHit": 0,
    "actualBoardRank": null,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022601201": {
+   "date": "2026-12-05",
+   "league": "nba",
+   "matchup": "BOS@DET",
+   "actualPlayerId": 202331,
+   "actualName": "P. George",
+   "actualTeam": "BOS",
+   "pickPlayerId": 1641709,
+   "pickName": "Thompson",
+   "pickHit": 0,
+   "actualBoardRank": 3,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022601204": {
+   "date": "2026-12-05",
+   "league": "nba",
+   "matchup": "MEM@POR",
+   "actualPlayerId": 1642907,
+   "actualName": "C. Coward",
+   "actualTeam": "MEM",
+   "pickPlayerId": 1630166,
+   "pickName": "Avdija",
+   "pickHit": 0,
+   "actualBoardRank": 5,
    "pickBookOdds": null,
    "actualBookOdds": null,
    "actualBookRank": null

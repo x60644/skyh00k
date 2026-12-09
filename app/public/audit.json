@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T02:30:07Z",
+ "generated": "2026-12-09T00:00:21Z",
  "games": {
   "1022600248": {
    "date": "2026-08-12",
@@ -5202,6 +5202,66 @@
    "pickName": "Murray",
    "pickHit": 0,
    "actualBoardRank": 5,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022601212": {
+   "date": "2026-12-07",
+   "league": "nba",
+   "matchup": "MIA@IND",
+   "actualPlayerId": 1629614,
+   "actualName": "A. Nembhard",
+   "actualTeam": "IND",
+   "pickPlayerId": 1628389,
+   "pickName": "Adebayo",
+   "pickHit": 0,
+   "actualBoardRank": 3,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022601213": {
+   "date": "2026-12-07",
+   "league": "nba",
+   "matchup": "CHA@TOR",
+   "actualPlayerId": 1630567,
+   "actualName": "S. Barnes",
+   "actualTeam": "TOR",
+   "pickPlayerId": 1641706,
+   "pickName": "Miller",
+   "pickHit": 0,
+   "actualBoardRank": null,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022601214": {
+   "date": "2026-12-07",
+   "league": "nba",
+   "matchup": "BKN@CHI",
+   "actualPlayerId": 1629008,
+   "actualName": "M. Porter Jr.",
+   "actualTeam": "BKN",
+   "pickPlayerId": 1629008,
+   "pickName": "Porter Jr.",
+   "pickHit": 1,
+   "actualBoardRank": 1,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022601215": {
+   "date": "2026-12-07",
+   "league": "nba",
+   "matchup": "GSW@NOP",
+   "actualPlayerId": 201939,
+   "actualName": "S. Curry",
+   "actualTeam": "GSW",
+   "pickPlayerId": 1641764,
+   "pickName": "Podziemski",
+   "pickHit": 0,
+   "actualBoardRank": null,
    "pickBookOdds": null,
    "actualBookOdds": null,
    "actualBookRank": null

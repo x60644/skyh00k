@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T02:30:07Z",
+ "generated": "2026-12-10T02:30:14Z",
  "games": {
   "1022600248": {
    "date": "2026-08-12",
@@ -5262,6 +5262,36 @@
    "pickName": "Podziemski",
    "pickHit": 0,
    "actualBoardRank": null,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022601229": {
+   "date": "2026-12-08",
+   "league": "nba",
+   "matchup": "BOS@ATL",
+   "actualPlayerId": 1630168,
+   "actualName": "O. Okongwu",
+   "actualTeam": "ATL",
+   "pickPlayerId": 1643412,
+   "pickName": "Flemings",
+   "pickHit": 0,
+   "actualBoardRank": 6,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022601230": {
+   "date": "2026-12-08",
+   "league": "nba",
+   "matchup": "SAS@MEM",
+   "actualPlayerId": 1642264,
+   "actualName": "S. Castle",
+   "actualTeam": "SAS",
+   "pickPlayerId": 1630170,
+   "pickName": "Vassell",
+   "pickHit": 0,
+   "actualBoardRank": 4,
    "pickBookOdds": null,
    "actualBookOdds": null,
    "actualBookRank": null

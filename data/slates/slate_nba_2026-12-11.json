@@ -1,0 +1,561 @@
+{
+ "generated": "2026-12-12T00:02:00Z",
+ "date": "2026-12-11",
+ "league": "nba",
+ "games": [
+  {
+   "id": "0062600001",
+   "league": "nba",
+   "tipEt": "8:00 pm ET",
+   "home": {
+    "tri": "BOS",
+    "name": "Boston Celtics",
+    "teamId": 1610612738
+   },
+   "away": {
+    "tri": "SAS",
+    "name": "San Antonio Spurs",
+    "teamId": 1610612759
+   },
+   "tip": {
+    "homePlayer": "Queta",
+    "awayPlayer": "Wembanyama",
+    "homeWinPct": 36
+   },
+   "topPick": {
+    "playerId": 1630170,
+    "name": "Vassell",
+    "pos": "G-F",
+    "side": "away",
+    "bookOdds": null,
+    "fairOdds": "+556",
+    "rank": 1,
+    "share": 50,
+    "verdict": null,
+    "why": "SAS controls the jump 64% here and scores the game's first point in 62% of its games; Vassell takes 50% of its opening shots and makes 43% of his own first look."
+   },
+   "rosters": {
+    "home": [
+     {
+      "playerId": 202331,
+      "name": "George",
+      "pos": "F",
+      "share": 10,
+      "fg": 60,
+      "att": 20,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 5,
+      "fairOdds": "+1081"
+     },
+     {
+      "playerId": 1629674,
+      "name": "Queta",
+      "pos": "C",
+      "share": 0,
+      "fg": 65,
+      "att": 89,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 6,
+      "fairOdds": "+1375"
+     },
+     {
+      "playerId": 1628401,
+      "name": "White",
+      "pos": "G",
+      "share": 0,
+      "fg": 45,
+      "att": 93,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 7,
+      "fairOdds": "+1762"
+     },
+     {
+      "playerId": 1628369,
+      "name": "Tatum",
+      "pos": "F-G",
+      "share": 0,
+      "fg": 45,
+      "att": 38,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 8,
+      "fairOdds": "+1762"
+     },
+     {
+      "playerId": 1641775,
+      "name": "Walsh",
+      "pos": "G",
+      "share": 0,
+      "fg": 47,
+      "att": 53,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 9,
+      "fairOdds": "+1762"
+     }
+    ],
+    "away": [
+     {
+      "playerId": 1630170,
+      "name": "Vassell",
+      "pos": "G-F",
+      "share": 50,
+      "fg": 43,
+      "att": 87,
+      "thin": false,
+      "hot": true,
+      "out": false,
+      "rank": 1,
+      "fairOdds": "+556"
+     },
+     {
+      "playerId": 1641705,
+      "name": "Wembanyama",
+      "pos": "F-C",
+      "share": 10,
+      "fg": 58,
+      "att": 83,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 2,
+      "fairOdds": "+863"
+     },
+     {
+      "playerId": 1642264,
+      "name": "Castle",
+      "pos": "G",
+      "share": 10,
+      "fg": 38,
+      "att": 91,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 3,
+      "fairOdds": "+863"
+     },
+     {
+      "playerId": 1628368,
+      "name": "Fox",
+      "pos": "G",
+      "share": 0,
+      "fg": 56,
+      "att": 89,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 4,
+      "fairOdds": "+1081"
+     },
+     {
+      "playerId": 1642844,
+      "name": "Harper",
+      "pos": "G",
+      "share": 0,
+      "fg": 61,
+      "att": 87,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 10,
+      "fairOdds": "+3837"
+     }
+    ]
+   },
+   "profile": {
+    "home": {
+     "tri": "BOS",
+     "games": 106,
+     "jumper": "Queta",
+     "jumperTipPct": 40,
+     "jumperTips": 92,
+     "teamTipPct": 45,
+     "firstShotPct": 43,
+     "firstScorePct": 54,
+     "firstAttFgPct": 44,
+     "fgaToFirstFg": 2.1,
+     "h2h": {
+      "w": 0,
+      "l": 2
+     }
+    },
+    "away": {
+     "tri": "SAS",
+     "games": 107,
+     "jumper": "Wembanyama",
+     "jumperTipPct": 90,
+     "jumperTips": 77,
+     "teamTipPct": 80,
+     "firstShotPct": 69,
+     "firstScorePct": 62,
+     "firstAttFgPct": 50,
+     "fgaToFirstFg": 2.0,
+     "h2h": {
+      "w": 2,
+      "l": 0
+     }
+    }
+   },
+   "last10": {
+    "home": [
+     {
+      "date": "2026-12-08",
+      "opp": "ATL",
+      "tip": null,
+      "firstShotUs": false,
+      "fb": "Okongwu",
+      "fbUs": false
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "DET",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "George",
+      "fbUs": true
+     },
+     {
+      "date": "2026-12-02",
+      "opp": "CHA",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Allen",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-30",
+      "opp": "DAL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Irving",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "SAS",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Wembanyama",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-22",
+      "opp": "GSW",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Green",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-21",
+      "opp": "SAC",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Pritchard",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-18",
+      "opp": "DEN",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Tatum",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-16",
+      "opp": "ORL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "George",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-15",
+      "opp": "DAL",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "George",
+      "fbUs": true
+     }
+    ],
+    "away": [
+     {
+      "date": "2026-12-08",
+      "opp": "MEM",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Castle",
+      "fbUs": true
+     },
+     {
+      "date": "2026-12-04",
+      "opp": "DAL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Castle",
+      "fbUs": true
+     },
+     {
+      "date": "2026-12-02",
+      "opp": "TOR",
+      "tip": true,
+      "firstShotUs": false,
+      "fb": "Harper",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-30",
+      "opp": "MIL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Herro",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "BOS",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Wembanyama",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-23",
+      "opp": "SAC",
+      "tip": null,
+      "firstShotUs": true,
+      "fb": "Hunter",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-21",
+      "opp": "NOP",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Champagnie",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-19",
+      "opp": "LAC",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Garland",
+      "fbUs": false
+     },
+     {
+      "date": "2026-11-17",
+      "opp": "DET",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Vassell",
+      "fbUs": true
+     },
+     {
+      "date": "2026-11-15",
+      "opp": "UTA",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Wembanyama",
+      "fbUs": true
+     }
+    ]
+   },
+   "callouts": [
+    {
+     "tag": "IN",
+     "text": "D. Vassell takes 50% of SAS first shots over the last 10 games"
+    },
+    {
+     "tag": "IN",
+     "text": "BOS wins parsed opening tips at 45%, SAS at 80%"
+    },
+    {
+     "tag": "WATCH",
+     "text": "V. Wembanyama has 8 second-chance first baskets — putback pathway"
+    }
+   ],
+   "badges": [
+    {
+     "player": "Wembanyama",
+     "items": [
+      {
+       "icon": "🪝",
+       "label": "Tip Titan",
+       "note": "90% jump wins",
+       "tier": "gold"
+      },
+      {
+       "icon": "⚡",
+       "label": "Instant Offense",
+       "note": "20 first points",
+       "tier": "gold"
+      },
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "8 second-chance first points",
+       "tier": ""
+      }
+     ]
+    },
+    {
+     "player": "Vassell",
+     "items": [
+      {
+       "icon": "🎯",
+       "label": "First Look",
+       "note": "50% first-shot share",
+       "tier": "gold"
+      },
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "3 second-chance first points",
+       "tier": ""
+      }
+     ]
+    },
+    {
+     "player": "George",
+     "items": [
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "3 second-chance first points",
+       "tier": ""
+      }
+     ]
+    }
+   ],
+   "shots": {
+    "playerLabel": "Vassell L10",
+    "player": {
+     "makes": [
+      [
+       257,
+       405
+      ]
+     ],
+     "misses": [
+      [
+       290,
+       393
+      ],
+      [
+       400,
+       403
+      ],
+      [
+       166,
+       163
+      ],
+      [
+       257,
+       160
+      ],
+      [
+       30,
+       242
+      ]
+     ]
+    },
+    "team": {
+     "makes": [
+      [
+       250,
+       416
+      ],
+      [
+       257,
+       405
+      ],
+      [
+       331,
+       166
+      ],
+      [
+       13,
+       413
+      ],
+      [
+       495,
+       411
+      ],
+      [
+       349,
+       287
+      ],
+      [
+       231,
+       410
+      ],
+      [
+       246,
+       421
+      ],
+      [
+       152,
+       372
+      ],
+      [
+       247,
+       414
+      ]
+     ],
+     "misses": [
+      [
+       290,
+       393
+      ],
+      [
+       400,
+       403
+      ],
+      [
+       166,
+       163
+      ],
+      [
+       257,
+       160
+      ],
+      [
+       425,
+       210
+      ],
+      [
+       30,
+       242
+      ],
+      [
+       297,
+       395
+      ],
+      [
+       276,
+       225
+      ],
+      [
+       14,
+       400
+      ],
+      [
+       427,
+       231
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

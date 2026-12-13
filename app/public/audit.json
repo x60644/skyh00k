@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T02:30:13Z",
+ "generated": "2026-12-13T01:55:09Z",
  "games": {
   "1022600248": {
    "date": "2026-08-12",
@@ -5485,6 +5485,21 @@
    "actualTeam": "HOU",
    "pickPlayerId": 201142,
    "pickName": "Durant",
+   "pickHit": 1,
+   "actualBoardRank": 1,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0062600001": {
+   "date": "2026-12-11",
+   "league": "nba",
+   "matchup": "SAS@BOS",
+   "actualPlayerId": 1630170,
+   "actualName": "D. Vassell",
+   "actualTeam": "SAS",
+   "pickPlayerId": 1630170,
+   "pickName": "Vassell",
    "pickHit": 1,
    "actualBoardRank": 1,
    "pickBookOdds": null,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T02:30:12Z",
+ "generated": "2026-12-18T14:48:05Z",
  "games": {
   "1022600248": {
    "date": "2026-08-12",
@@ -5502,6 +5502,51 @@
    "pickName": "Vassell",
    "pickHit": 1,
    "actualBoardRank": 1,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600381": {
+   "date": "2026-12-17",
+   "league": "nba",
+   "matchup": "POR@IND",
+   "actualPlayerId": 1629630,
+   "actualName": "J. Morant",
+   "actualTeam": "POR",
+   "pickPlayerId": 1627826,
+   "pickName": "Zubac",
+   "pickHit": 0,
+   "actualBoardRank": 7,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600382": {
+   "date": "2026-12-17",
+   "league": "nba",
+   "matchup": "DAL@PHI",
+   "actualPlayerId": 1642843,
+   "actualName": "C. Flagg",
+   "actualTeam": "DAL",
+   "pickPlayerId": 2544,
+   "pickName": "James",
+   "pickHit": 0,
+   "actualBoardRank": 4,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600383": {
+   "date": "2026-12-17",
+   "league": "nba",
+   "matchup": "ATL@DEN",
+   "actualPlayerId": 203999,
+   "actualName": "N. Joki\u0107",
+   "actualTeam": "DEN",
+   "pickPlayerId": 1627750,
+   "pickName": "Murray",
+   "pickHit": 0,
+   "actualBoardRank": 2,
    "pickBookOdds": null,
    "actualBookOdds": null,
    "actualBookRank": null

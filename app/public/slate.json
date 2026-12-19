@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T00:03:18Z",
+ "generated": "2026-12-19T02:32:00Z",
  "date": "2026-12-18",
  "league": "nba",
  "games": [
   {
    "id": "0022600384",
    "league": "nba",
-   "tipEt": "7:00 pm ET",
+   "tipEt": "Final",
    "home": {
     "tri": "CHA",
     "name": "Charlotte Hornets",
@@ -517,7 +517,7 @@
   {
    "id": "0022600386",
    "league": "nba",
-   "tipEt": "7:00 pm ET",
+   "tipEt": "4th Qtr             ",
    "home": {
     "tri": "WAS",
     "name": "Washington Wizards",
@@ -1057,7 +1057,7 @@
   {
    "id": "0022600390",
    "league": "nba",
-   "tipEt": "7:00 pm ET",
+   "tipEt": "4th Qtr             ",
    "home": {
     "tri": "TOR",
     "name": "Toronto Raptors",
@@ -1561,7 +1561,7 @@
   {
    "id": "0022600387",
    "league": "nba",
-   "tipEt": "7:30 pm ET",
+   "tipEt": "3rd Qtr             ",
    "home": {
     "tri": "BOS",
     "name": "Boston Celtics",
@@ -2072,7 +2072,7 @@
   {
    "id": "0022600388",
    "league": "nba",
-   "tipEt": "7:30 pm ET",
+   "tipEt": "3rd Qtr             ",
    "home": {
     "tri": "BKN",
     "name": "Brooklyn Nets",
@@ -2602,7 +2602,7 @@
   {
    "id": "0022600389",
    "league": "nba",
-   "tipEt": "7:30 pm ET",
+   "tipEt": "3rd Qtr             ",
    "home": {
     "tri": "DET",
     "name": "Detroit Pistons",
@@ -3116,7 +3116,7 @@
   {
    "id": "0022600385",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "Halftime            ",
    "home": {
     "tri": "MIA",
     "name": "Miami Heat",
@@ -3661,7 +3661,7 @@
   {
    "id": "0022600391",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "Halftime            ",
    "home": {
     "tri": "MEM",
     "name": "Memphis Grizzlies",
@@ -4183,7 +4183,7 @@
   {
    "id": "0022600392",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "3rd Qtr             ",
    "home": {
     "tri": "MIL",
     "name": "Milwaukee Bucks",
@@ -4214,19 +4214,6 @@
    "rosters": {
     "home": [
      {
-      "playerId": 1629639,
-      "name": "Herro",
-      "pos": "G",
-      "share": 20,
-      "fg": 38,
-      "att": 26,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 3,
-      "fairOdds": "+860"
-     },
-     {
       "playerId": 1631157,
       "name": "Rollins",
       "pos": "G",
@@ -4236,8 +4223,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 4,
-      "fairOdds": "+1043"
+      "rank": 2,
+      "fairOdds": "+860"
      },
      {
       "playerId": 1642276,
@@ -4249,8 +4236,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 5,
-      "fairOdds": "+1100"
+      "rank": 3,
+      "fairOdds": "+860"
      },
      {
       "playerId": 1628398,
@@ -4262,8 +4249,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 6,
-      "fairOdds": "+1399"
+      "rank": 4,
+      "fairOdds": "+1043"
      }
     ],
     "away": [
@@ -4281,19 +4268,6 @@
       "fairOdds": "+549"
      },
      {
-      "playerId": 1628415,
-      "name": "Brooks",
-      "pos": "G-F",
-      "share": 20,
-      "fg": 47,
-      "att": 79,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 2,
-      "fairOdds": "+860"
-     },
-     {
       "playerId": 1642863,
       "name": "Maluach",
       "pos": "C",
@@ -4303,8 +4277,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 7,
-      "fairOdds": "+1745"
+      "rank": 5,
+      "fairOdds": "+1100"
      },
      {
       "playerId": 1628970,
@@ -4316,8 +4290,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 8,
-      "fairOdds": "+1745"
+      "rank": 6,
+      "fairOdds": "+1399"
      }
     ]
    },
@@ -4685,7 +4659,7 @@
   {
    "id": "0022600393",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "Halftime            ",
    "home": {
     "tri": "MIN",
     "name": "Minnesota Timberwolves",
@@ -5180,7 +5154,7 @@
   {
    "id": "0022600394",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "3rd Qtr             ",
    "home": {
     "tri": "NOP",
     "name": "New Orleans Pelicans",
@@ -5699,7 +5673,7 @@
   {
    "id": "0022600395",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "Halftime            ",
    "home": {
     "tri": "SAS",
     "name": "San Antonio Spurs",

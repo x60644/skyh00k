@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:02:15Z",
+ "generated": "2026-12-20T02:32:32Z",
  "date": "2026-12-19",
  "league": "nba",
  "games": [
@@ -30,9 +30,9 @@
     "bookOdds": null,
     "fairOdds": "+563",
     "rank": 1,
-    "share": 30,
+    "share": 20,
     "verdict": null,
-    "why": "CHA controls the jump 44% here and scores the game's first point in 46% of its games; Miller takes 30% of its opening shots and makes 39% of his own first look."
+    "why": "CHA controls the jump 44% here and scores the game's first point in 46% of its games; Miller takes 20% of its opening shots and makes 40% of his own first look."
    },
    "rosters": {
     "home": [
@@ -40,9 +40,9 @@
       "playerId": 1641706,
       "name": "Miller",
       "pos": "F",
-      "share": 30,
-      "fg": 39,
-      "att": 89,
+      "share": 20,
+      "fg": 40,
+      "att": 90,
       "thin": false,
       "hot": true,
       "out": false,
@@ -53,9 +53,9 @@
       "playerId": 1628960,
       "name": "Allen",
       "pos": "G",
-      "share": 20,
-      "fg": 48,
-      "att": 21,
+      "share": 30,
+      "fg": 45,
+      "att": 22,
       "thin": false,
       "hot": false,
       "out": false,
@@ -67,8 +67,8 @@
       "name": "White",
       "pos": "G",
       "share": 10,
-      "fg": 49,
-      "att": 39,
+      "fg": 48,
+      "att": 40,
       "thin": false,
       "hot": false,
       "out": false,
@@ -80,8 +80,8 @@
       "name": "Diabaté",
       "pos": "F",
       "share": 0,
-      "fg": 66,
-      "att": 71,
+      "fg": 67,
+      "att": 72,
       "thin": false,
       "hot": false,
       "out": false,
@@ -93,8 +93,8 @@
       "name": "Reid",
       "pos": "C-F",
       "share": 0,
-      "fg": 20,
-      "att": 25,
+      "fg": 19,
+      "att": 26,
       "thin": false,
       "hot": false,
       "out": false,
@@ -108,8 +108,8 @@
       "name": "Camara",
       "pos": "F",
       "share": 20,
-      "fg": 43,
-      "att": 108,
+      "fg": 42,
+      "att": 109,
       "thin": false,
       "hot": false,
       "out": false,
@@ -122,7 +122,7 @@
       "pos": "F",
       "share": 20,
       "fg": 48,
-      "att": 89,
+      "att": 90,
       "thin": false,
       "hot": false,
       "out": false,
@@ -147,8 +147,8 @@
       "name": "Morant",
       "pos": "G",
       "share": 10,
-      "fg": 58,
-      "att": 12,
+      "fg": 62,
+      "att": 13,
       "thin": false,
       "hot": false,
       "out": false,
@@ -173,25 +173,25 @@
    "profile": {
     "home": {
      "tri": "CHA",
-     "games": 108,
+     "games": 109,
      "jumper": "Kalkbrenner",
      "jumperTipPct": 39,
      "jumperTips": 33,
-     "teamTipPct": 44,
-     "firstShotPct": 48,
+     "teamTipPct": 45,
+     "firstShotPct": 49,
      "firstScorePct": 46,
-     "firstAttFgPct": 51,
+     "firstAttFgPct": 50,
      "fgaToFirstFg": 2.2,
      "h2h": null
     },
     "away": {
      "tri": "POR",
-     "games": 109,
+     "games": 110,
      "jumper": "Clingan",
      "jumperTipPct": 56,
-     "jumperTips": 103,
-     "teamTipPct": 57,
-     "firstShotPct": 56,
+     "jumperTips": 104,
+     "teamTipPct": 56,
+     "firstShotPct": 55,
      "firstScorePct": 46,
      "firstAttFgPct": 36,
      "fgaToFirstFg": 2.5,
@@ -214,6 +214,14 @@
       "tip": false,
       "firstShotUs": false,
       "fb": "Barnes",
+      "fbUs": false
+     },
+     {
+      "date": "2026-12-19",
+      "opp": "POR",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Morant",
       "fbUs": false
      },
      {
@@ -271,14 +279,6 @@
       "firstShotUs": true,
       "fb": "White",
       "fbUs": true
-     },
-     {
-      "date": "2026-11-23",
-      "opp": "MEM",
-      "tip": true,
-      "firstShotUs": true,
-      "fb": "White",
-      "fbUs": true
      }
     ],
     "away": [
@@ -297,6 +297,14 @@
       "firstShotUs": false,
       "fb": "Coward",
       "fbUs": false
+     },
+     {
+      "date": "2026-12-19",
+      "opp": "CHA",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Morant",
+      "fbUs": true
      },
      {
       "date": "2026-12-17",
@@ -353,25 +361,17 @@
       "firstShotUs": false,
       "fb": "Maxey",
       "fbUs": false
-     },
-     {
-      "date": "2026-11-21",
-      "opp": "NYK",
-      "tip": false,
-      "firstShotUs": false,
-      "fb": "Brunson",
-      "fbUs": false
      }
     ]
    },
    "callouts": [
     {
      "tag": "IN",
-     "text": "B. Miller takes 30% of CHA first shots over the last 10 games"
+     "text": "B. Miller takes 20% of CHA first shots over the last 10 games"
     },
     {
      "tag": "IN",
-     "text": "CHA wins parsed opening tips at 44%, POR at 57%"
+     "text": "CHA wins parsed opening tips at 45%, POR at 56%"
     },
     {
      "tag": "WATCH",
@@ -422,12 +422,13 @@
    "shots": {
     "playerLabel": "Miller L10",
     "player": {
-     "makes": [],
-     "misses": [
+     "makes": [
       [
-       326,
-       319
-      ],
+       250,
+       405
+      ]
+     ],
+     "misses": [
       [
        274,
        316
@@ -457,10 +458,6 @@
     "team": {
      "makes": [
       [
-       286,
-       350
-      ],
-      [
        241,
        420
       ],
@@ -489,6 +486,10 @@
        171
       ],
       [
+       250,
+       405
+      ],
+      [
        248,
        366
       ],
@@ -498,14 +499,6 @@
       ]
      ],
      "misses": [
-      [
-       326,
-       319
-      ],
-      [
-       266,
-       368
-      ],
       [
        274,
        316
@@ -541,6 +534,10 @@
       [
        392,
        211
+      ],
+      [
+       112,
+       193
       ],
       [
        194,
@@ -1678,7 +1675,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 9,
+      "rank": 8,
       "fairOdds": "+1838"
      }
     ],
@@ -1723,19 +1720,6 @@
       "fairOdds": "+1699"
      },
      {
-      "playerId": 1629680,
-      "name": "Thybulle",
-      "pos": "G-F",
-      "share": 0,
-      "fg": 52,
-      "att": 21,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 8,
-      "fairOdds": "+1838"
-     },
-     {
       "playerId": 1631117,
       "name": "Kessler",
       "pos": "C",
@@ -1745,8 +1729,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 10,
-      "fairOdds": "+4102"
+      "rank": 9,
+      "fairOdds": "+1838"
      }
     ]
    },

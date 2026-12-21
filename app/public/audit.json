@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:30:14Z",
+ "generated": "2026-12-21T00:00:19Z",
  "games": {
   "1022600248": {
    "date": "2026-08-12",
@@ -5727,6 +5727,66 @@
    "pickName": "Wembanyama",
    "pickHit": 0,
    "actualBoardRank": 7,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600396": {
+   "date": "2026-12-19",
+   "league": "nba",
+   "matchup": "POR@CHA",
+   "actualPlayerId": 1629630,
+   "actualName": "J. Morant",
+   "actualTeam": "POR",
+   "pickPlayerId": 1641706,
+   "pickName": "Miller",
+   "pickHit": 0,
+   "actualBoardRank": 7,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600397": {
+   "date": "2026-12-19",
+   "league": "nba",
+   "matchup": "ORL@ATL",
+   "actualPlayerId": 1643412,
+   "actualName": "K. Flemings",
+   "actualTeam": "ATL",
+   "pickPlayerId": 1630217,
+   "pickName": "Bane",
+   "pickHit": 0,
+   "actualBoardRank": 6,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600398": {
+   "date": "2026-12-19",
+   "league": "nba",
+   "matchup": "CHI@DAL",
+   "actualPlayerId": 1642843,
+   "actualName": "C. Flagg",
+   "actualTeam": "DAL",
+   "pickPlayerId": 1642843,
+   "pickName": "Flagg",
+   "pickHit": 1,
+   "actualBoardRank": 1,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600399": {
+   "date": "2026-12-19",
+   "league": "nba",
+   "matchup": "LAL@DEN",
+   "actualPlayerId": 1631128,
+   "actualName": "C. Braun",
+   "actualTeam": "DEN",
+   "pickPlayerId": 1627750,
+   "pickName": "Murray",
+   "pickHit": 0,
+   "actualBoardRank": 8,
    "pickBookOdds": null,
    "actualBookOdds": null,
    "actualBookRank": null

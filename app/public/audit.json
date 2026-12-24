@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T02:30:15Z",
+ "generated": "2026-12-24T00:00:24Z",
  "games": {
   "1022600248": {
    "date": "2026-08-12",
@@ -6087,6 +6087,51 @@
    "pickName": "Murray",
    "pickHit": 0,
    "actualBoardRank": 9,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600420": {
+   "date": "2026-12-22",
+   "league": "nba",
+   "matchup": "TOR@WAS",
+   "actualPlayerId": 1642273,
+   "actualName": "K. George",
+   "actualTeam": "WAS",
+   "pickPlayerId": 1642273,
+   "pickName": "George",
+   "pickHit": 1,
+   "actualBoardRank": 1,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600421": {
+   "date": "2026-12-22",
+   "league": "nba",
+   "matchup": "DET@OKC",
+   "actualPlayerId": 1628392,
+   "actualName": "I. Hartenstein",
+   "actualTeam": "OKC",
+   "pickPlayerId": 1641709,
+   "pickName": "Thompson",
+   "pickHit": 0,
+   "actualBoardRank": 5,
+   "pickBookOdds": null,
+   "actualBookOdds": null,
+   "actualBookRank": null
+  },
+  "0022600422": {
+   "date": "2026-12-22",
+   "league": "nba",
+   "matchup": "DAL@GSW",
+   "actualPlayerId": 1630611,
+   "actualName": "G. Santos",
+   "actualTeam": "GSW",
+   "pickPlayerId": 1641764,
+   "pickName": "Podziemski",
+   "pickHit": 0,
+   "actualBoardRank": 3,
    "pickBookOdds": null,
    "actualBookOdds": null,
    "actualBookRank": null

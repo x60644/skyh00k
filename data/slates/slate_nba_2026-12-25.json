@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T00:02:01Z",
+ "generated": "2026-12-26T02:31:58Z",
  "date": "2026-12-25",
  "league": "nba",
  "games": [
@@ -1060,7 +1060,7 @@
   {
    "id": "0022600012",
    "league": "nba",
-   "tipEt": "Halftime            ",
+   "tipEt": "Final",
    "home": {
     "tri": "LAL",
     "name": "Los Angeles Lakers",
@@ -1074,7 +1074,7 @@
    "tip": {
     "homePlayer": "Kessler",
     "awayPlayer": "Embiid",
-    "homeWinPct": 49
+    "homeWinPct": 48
    },
    "topPick": {
     "playerId": 2544,
@@ -1086,7 +1086,7 @@
     "rank": 1,
     "share": 10,
     "verdict": null,
-    "why": "PHI controls the jump 51% here and scores the game's first point in 54% of its games; James takes 10% of its opening shots and makes 57% of his own first look."
+    "why": "PHI controls the jump 52% here and scores the game's first point in 54% of its games; James takes 10% of its opening shots and makes 57% of his own first look."
    },
    "rosters": {
     "home": [
@@ -1096,7 +1096,7 @@
       "pos": "G",
       "share": 10,
       "fg": 38,
-      "att": 73,
+      "att": 74,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1109,7 +1109,7 @@
       "pos": "F",
       "share": 10,
       "fg": 55,
-      "att": 85,
+      "att": 86,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1121,8 +1121,8 @@
       "name": "Thybulle",
       "pos": "G-F",
       "share": 0,
-      "fg": 55,
-      "att": 22,
+      "fg": 57,
+      "att": 23,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1147,8 +1147,8 @@
       "name": "Grimes",
       "pos": "G",
       "share": 0,
-      "fg": 52,
-      "att": 25,
+      "fg": 54,
+      "att": 26,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1175,8 +1175,8 @@
       "name": "Maxey",
       "pos": "G",
       "share": 0,
-      "fg": 48,
-      "att": 98,
+      "fg": 47,
+      "att": 99,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1189,7 +1189,7 @@
       "pos": "F",
       "share": 10,
       "fg": 60,
-      "att": 62,
+      "att": 63,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1201,8 +1201,8 @@
       "name": "Edgecombe",
       "pos": "G",
       "share": 10,
-      "fg": 49,
-      "att": 103,
+      "fg": 48,
+      "att": 104,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1214,10 +1214,10 @@
    "profile": {
     "home": {
      "tri": "LAL",
-     "games": 112,
+     "games": 113,
      "jumper": "Kessler",
-     "jumperTipPct": 22,
-     "jumperTips": 27,
+     "jumperTipPct": 21,
+     "jumperTips": 28,
      "teamTipPct": 49,
      "firstShotPct": 62,
      "firstScorePct": 61,
@@ -1227,14 +1227,14 @@
     },
     "away": {
      "tri": "PHI",
-     "games": 112,
+     "games": 113,
      "jumper": "Embiid",
      "jumperTipPct": 50,
      "jumperTips": 42,
      "teamTipPct": 52,
      "firstShotPct": 50,
      "firstScorePct": 54,
-     "firstAttFgPct": 62,
+     "firstAttFgPct": 61,
      "fgaToFirstFg": 1.8,
      "h2h": null
     }
@@ -1540,7 +1540,7 @@
   {
    "id": "0022600013",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "1st Qtr             ",
    "home": {
     "tri": "MIN",
     "name": "Minnesota Timberwolves",

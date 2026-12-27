@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T00:02:06Z",
+ "generated": "2026-12-27T02:31:56Z",
  "date": "2026-12-26",
  "league": "nba",
  "games": [
@@ -1107,7 +1107,7 @@
       "pos": "F-C",
       "share": 30,
       "fg": 47,
-      "att": 57,
+      "att": 58,
       "thin": false,
       "hot": true,
       "out": false,
@@ -1119,8 +1119,8 @@
       "name": "Bailey",
       "pos": "F",
       "share": 10,
-      "fg": 33,
-      "att": 101,
+      "fg": 32,
+      "att": 102,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1132,8 +1132,8 @@
       "name": "George",
       "pos": "G",
       "share": 0,
-      "fg": 45,
-      "att": 84,
+      "fg": 46,
+      "att": 85,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1147,8 +1147,8 @@
       "name": "Nembhard",
       "pos": "G-F",
       "share": 20,
-      "fg": 44,
-      "att": 81,
+      "fg": 45,
+      "att": 82,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1160,8 +1160,8 @@
       "name": "Zubac",
       "pos": "C",
       "share": 10,
-      "fg": 56,
-      "att": 27,
+      "fg": 54,
+      "att": 28,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1173,8 +1173,8 @@
       "name": "Nesmith",
       "pos": "G-F",
       "share": 20,
-      "fg": 44,
-      "att": 71,
+      "fg": 43,
+      "att": 72,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1186,8 +1186,8 @@
       "name": "Siakam",
       "pos": "F",
       "share": 0,
-      "fg": 52,
-      "att": 89,
+      "fg": 51,
+      "att": 90,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1199,26 +1199,26 @@
    "profile": {
     "home": {
      "tri": "UTA",
-     "games": 113,
+     "games": 114,
      "jumper": "Filipowski",
      "jumperTipPct": 37,
      "jumperTips": 27,
-     "teamTipPct": 55,
+     "teamTipPct": 54,
      "firstShotPct": 53,
      "firstScorePct": 52,
      "firstAttFgPct": 36,
-     "fgaToFirstFg": 2.5,
+     "fgaToFirstFg": 2.6,
      "h2h": null
     },
     "away": {
      "tri": "IND",
-     "games": 112,
+     "games": 113,
      "jumper": "Huff",
      "jumperTipPct": 49,
      "jumperTips": 51,
      "teamTipPct": 50,
      "firstShotPct": 54,
-     "firstScorePct": 48,
+     "firstScorePct": 49,
      "firstAttFgPct": 42,
      "fgaToFirstFg": 2.0,
      "h2h": null
@@ -1240,6 +1240,14 @@
       "tip": null,
       "firstShotUs": true,
       "fb": "Herro",
+      "fbUs": false
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "IND",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Oubre Jr.",
       "fbUs": false
      },
      {
@@ -1297,14 +1305,6 @@
       "firstShotUs": false,
       "fb": "Camara",
       "fbUs": false
-     },
-     {
-      "date": "2026-12-01",
-      "opp": "GSW",
-      "tip": false,
-      "firstShotUs": false,
-      "fb": "Bailey",
-      "fbUs": true
      }
     ],
     "away": [
@@ -1322,6 +1322,14 @@
       "tip": false,
       "firstShotUs": true,
       "fb": "Nembhard",
+      "fbUs": true
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "UTA",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Oubre Jr.",
       "fbUs": true
      },
      {
@@ -1379,14 +1387,6 @@
       "firstShotUs": true,
       "fb": "Zubac",
       "fbUs": true
-     },
-     {
-      "date": "2026-12-01",
-      "opp": "CLE",
-      "tip": true,
-      "firstShotUs": true,
-      "fb": "Allen",
-      "fbUs": false
      }
     ]
    },
@@ -1397,11 +1397,7 @@
     },
     {
      "tag": "IN",
-     "text": "UTA wins parsed opening tips at 55%, IND at 50%"
-    },
-    {
-     "tag": "IN",
-     "text": "UTA concedes first baskets to opposing guards at 1.3× league rate (n=52)"
+     "text": "UTA wins parsed opening tips at 54%, IND at 50%"
     },
     {
      "tag": "WATCH",
@@ -1478,15 +1474,19 @@
       [
        22,
        418
+      ],
+      [
+       195,
+       412
+      ],
+      [
+       436,
+       234
       ]
      ]
     },
     "team": {
      "makes": [
-      [
-       68,
-       220
-      ],
       [
        90,
        217
@@ -1514,6 +1514,10 @@
       [
        251,
        419
+      ],
+      [
+       268,
+       387
       ],
       [
        185,
@@ -1558,6 +1562,30 @@
        208
       ],
       [
+       448,
+       272
+      ],
+      [
+       195,
+       412
+      ],
+      [
+       308,
+       371
+      ],
+      [
+       171,
+       352
+      ],
+      [
+       436,
+       234
+      ],
+      [
+       325,
+       309
+      ],
+      [
        395,
        222
       ]
@@ -1582,7 +1610,7 @@
    "tip": {
     "homePlayer": "Sharpe",
     "awayPlayer": "Queen",
-    "homeWinPct": 63
+    "homeWinPct": 64
    },
    "topPick": {
     "playerId": 1642274,
@@ -1594,7 +1622,7 @@
     "rank": 1,
     "share": 30,
     "verdict": null,
-    "why": "NOP controls the jump 37% here and scores the game's first point in 48% of its games; Missi takes 30% of its opening shots and makes 51% of his own first look."
+    "why": "NOP controls the jump 36% here and scores the game's first point in 48% of its games; Missi takes 30% of its opening shots and makes 51% of his own first look."
    },
    "rosters": {
     "home": [
@@ -1612,12 +1640,12 @@
       "fairOdds": "+835"
      },
      {
-      "playerId": 1643414,
-      "name": "Brown Jr.",
-      "pos": "G",
+      "playerId": 1642874,
+      "name": "Wolf",
+      "pos": "F",
       "share": 10,
-      "fg": 39,
-      "att": 23,
+      "fg": 30,
+      "att": 64,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1625,12 +1653,12 @@
       "fairOdds": "+1049"
      },
      {
-      "playerId": 1642874,
-      "name": "Wolf",
-      "pos": "F",
+      "playerId": 203944,
+      "name": "Randle",
+      "pos": "F-C",
       "share": 10,
-      "fg": 30,
-      "att": 63,
+      "fg": 39,
+      "att": 31,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1638,29 +1666,29 @@
       "fairOdds": "+1096"
      },
      {
-      "playerId": 203944,
-      "name": "Randle",
-      "pos": "F-C",
-      "share": 10,
-      "fg": 40,
-      "att": 30,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 6,
-      "fairOdds": "+1200"
-     },
-     {
       "playerId": 1630549,
       "name": "Sharpe",
       "pos": "C",
       "share": 0,
       "fg": 51,
-      "att": 81,
+      "att": 82,
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 8,
+      "rank": 7,
+      "fairOdds": "+1657"
+     },
+     {
+      "playerId": 1643414,
+      "name": "Brown Jr.",
+      "pos": "G",
+      "share": 0,
+      "fg": 38,
+      "att": 24,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 9,
       "fairOdds": "+1712"
      }
     ],
@@ -1696,13 +1724,13 @@
       "name": "Williamson",
       "pos": "F",
       "share": 0,
-      "fg": 60,
-      "att": 87,
+      "fg": 59,
+      "att": 88,
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 7,
-      "fairOdds": "+1657"
+      "rank": 6,
+      "fairOdds": "+1200"
      },
      {
       "playerId": 1630530,
@@ -1714,7 +1742,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 9,
+      "rank": 8,
       "fairOdds": "+1712"
      },
      {
@@ -1722,8 +1750,8 @@
       "name": "Fears",
       "pos": "G",
       "share": 0,
-      "fg": 42,
-      "att": 113,
+      "fg": 41,
+      "att": 114,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1735,20 +1763,20 @@
    "profile": {
     "home": {
      "tri": "BKN",
-     "games": 112,
+     "games": 113,
      "jumper": "Sharpe",
-     "jumperTipPct": 33,
-     "jumperTips": 36,
-     "teamTipPct": 49,
+     "jumperTipPct": 35,
+     "jumperTips": 37,
+     "teamTipPct": 50,
      "firstShotPct": 52,
-     "firstScorePct": 40,
+     "firstScorePct": 41,
      "firstAttFgPct": 46,
      "fgaToFirstFg": 2.3,
      "h2h": null
     },
     "away": {
      "tri": "NOP",
-     "games": 114,
+     "games": 115,
      "jumper": "Queen",
      "jumperTipPct": 21,
      "jumperTips": 39,
@@ -1756,7 +1784,7 @@
      "firstShotPct": 27,
      "firstScorePct": 48,
      "firstAttFgPct": 48,
-     "fgaToFirstFg": 2.0,
+     "fgaToFirstFg": 2.1,
      "h2h": null
     }
    },
@@ -1776,6 +1804,14 @@
       "tip": false,
       "firstShotUs": false,
       "fb": "Porter Jr.",
+      "fbUs": true
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "NOP",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Murphy III",
       "fbUs": true
      },
      {
@@ -1833,14 +1869,6 @@
       "firstShotUs": true,
       "fb": "Harper Jr.",
       "fbUs": false
-     },
-     {
-      "date": "2026-12-02",
-      "opp": "OKC",
-      "tip": true,
-      "firstShotUs": true,
-      "fb": "Brown Jr.",
-      "fbUs": true
      }
     ],
     "away": [
@@ -1858,6 +1886,14 @@
       "tip": true,
       "firstShotUs": true,
       "fb": "Curry",
+      "fbUs": false
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "BKN",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Murphy III",
       "fbUs": false
      },
      {
@@ -1915,14 +1951,6 @@
       "firstShotUs": false,
       "fb": "Hunter",
       "fbUs": false
-     },
-     {
-      "date": "2026-12-02",
-      "opp": "LAL",
-      "tip": null,
-      "firstShotUs": false,
-      "fb": "Thybulle",
-      "fbUs": false
      }
     ]
    },
@@ -1933,7 +1961,7 @@
     },
     {
      "tag": "IN",
-     "text": "BKN wins parsed opening tips at 49%, NOP at 28%"
+     "text": "BKN wins parsed opening tips at 50%, NOP at 28%"
     },
     {
      "tag": "IN",
@@ -1994,10 +2022,6 @@
      ],
      "misses": [
       [
-       250,
-       416
-      ],
-      [
        220,
        393
       ],
@@ -2013,10 +2037,6 @@
     },
     "team": {
      "makes": [
-      [
-       284,
-       410
-      ],
       [
        213,
        311
@@ -2046,6 +2066,10 @@
        397
       ],
       [
+       213,
+       356
+      ],
+      [
        223,
        417
       ],
@@ -2055,22 +2079,6 @@
       ]
      ],
      "misses": [
-      [
-       257,
-       259
-      ],
-      [
-       250,
-       416
-      ],
-      [
-       67,
-       240
-      ],
-      [
-       66,
-       182
-      ],
       [
        387,
        279
@@ -2098,6 +2106,26 @@
       [
        266,
        411
+      ],
+      [
+       168,
+       318
+      ],
+      [
+       239,
+       392
+      ],
+      [
+       484,
+       304
+      ],
+      [
+       259,
+       389
+      ],
+      [
+       260,
+       403
       ],
       [
        17,
@@ -2686,7 +2714,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 9,
+      "rank": 8,
       "fairOdds": "+1712"
      }
     ],
@@ -2742,19 +2770,6 @@
       "out": false,
       "rank": 5,
       "fairOdds": "+1096"
-     },
-     {
-      "playerId": 1628381,
-      "name": "Collins",
-      "pos": "F-C",
-      "share": 0,
-      "fg": 39,
-      "att": 28,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 8,
-      "fairOdds": "+1712"
      }
     ]
    },
@@ -3175,8 +3190,8 @@
     "homeWinPct": 38
    },
    "topPick": {
-    "playerId": 1626164,
-    "name": "Booker",
+    "playerId": 1631221,
+    "name": "Gillespie",
     "pos": "G",
     "side": "away",
     "bookOdds": null,
@@ -3184,7 +3199,7 @@
     "rank": 1,
     "share": 10,
     "verdict": null,
-    "why": "PHX controls the jump 62% here and scores the game's first point in 54% of its games; Booker takes 10% of its opening shots and makes 37% of his own first look."
+    "why": "PHX controls the jump 62% here and scores the game's first point in 54% of its games; Gillespie takes 10% of its opening shots and makes 46% of his own first look."
    },
    "rosters": {
     "home": [
@@ -3198,8 +3213,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 3,
-      "fairOdds": "+835"
+      "rank": 4,
+      "fairOdds": "+1049"
      },
      {
       "playerId": 1642843,
@@ -3211,8 +3226,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 4,
-      "fairOdds": "+1049"
+      "rank": 5,
+      "fairOdds": "+1096"
      },
      {
       "playerId": 1629655,
@@ -3224,11 +3239,24 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 5,
-      "fairOdds": "+1096"
+      "rank": 6,
+      "fairOdds": "+1200"
      }
     ],
     "away": [
+     {
+      "playerId": 1631221,
+      "name": "Gillespie",
+      "pos": "G",
+      "share": 10,
+      "fg": 46,
+      "att": 99,
+      "thin": false,
+      "hot": true,
+      "out": false,
+      "rank": 1,
+      "fairOdds": "+579"
+     },
      {
       "playerId": 1626164,
       "name": "Booker",
@@ -3237,10 +3265,10 @@
       "fg": 37,
       "att": 94,
       "thin": false,
-      "hot": true,
+      "hot": false,
       "out": false,
-      "rank": 1,
-      "fairOdds": "+579"
+      "rank": 2,
+      "fairOdds": "+835"
      },
      {
       "playerId": 1628970,
@@ -3252,7 +3280,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 2,
+      "rank": 3,
       "fairOdds": "+835"
      },
      {
@@ -3265,8 +3293,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 6,
-      "fairOdds": "+1200"
+      "rank": 7,
+      "fairOdds": "+1657"
      }
     ]
    },
@@ -3467,7 +3495,7 @@
    "callouts": [
     {
      "tag": "IN",
-     "text": "D. Booker takes 10% of PHX first shots over the last 10 games"
+     "text": "C. Gillespie takes 10% of PHX first shots over the last 10 games"
     },
     {
      "tag": "IN",
@@ -3518,38 +3546,18 @@
     }
    ],
    "shots": {
-    "playerLabel": "Booker L10",
+    "playerLabel": "Gillespie L10",
     "player": {
      "makes": [
       [
-       134,
-       292
-      ],
-      [
-       137,
-       270
-      ],
-      [
-       213,
-       303
+       62,
+       247
       ]
      ],
      "misses": [
       [
-       171,
-       170
-      ],
-      [
-       86,
-       220
-      ],
-      [
-       317,
-       319
-      ],
-      [
-       123,
-       245
+       113,
+       198
       ]
      ]
     },

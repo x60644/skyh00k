@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:02:35Z",
+ "generated": "2026-12-28T02:32:06Z",
  "date": "2026-12-27",
  "league": "nba",
  "games": [
@@ -537,7 +537,7 @@
   {
    "id": "0022600447",
    "league": "nba",
-   "tipEt": "1st Qtr             ",
+   "tipEt": "2nd Qtr             ",
    "home": {
     "tri": "CLE",
     "name": "Cleveland Cavaliers",
@@ -551,7 +551,7 @@
    "tip": {
     "homePlayer": "Allen",
     "awayPlayer": "Sarr",
-    "homeWinPct": 63
+    "homeWinPct": 62
    },
    "topPick": {
     "playerId": 1630596,
@@ -563,7 +563,7 @@
     "rank": 1,
     "share": 10,
     "verdict": null,
-    "why": "CLE controls the jump 63% here and scores the game's first point in 61% of its games; Mobley takes 10% of its opening shots and makes 65% of his own first look."
+    "why": "CLE controls the jump 62% here and scores the game's first point in 61% of its games; Mobley takes 10% of its opening shots and makes 66% of his own first look."
    },
    "rosters": {
     "home": [
@@ -572,8 +572,8 @@
       "name": "Mobley",
       "pos": "C",
       "share": 10,
-      "fg": 65,
-      "att": 81,
+      "fg": 66,
+      "att": 82,
       "thin": false,
       "hot": true,
       "out": false,
@@ -585,8 +585,8 @@
       "name": "Allen",
       "pos": "C",
       "share": 10,
-      "fg": 63,
-      "att": 81,
+      "fg": 62,
+      "att": 82,
       "thin": false,
       "hot": false,
       "out": false,
@@ -598,8 +598,8 @@
       "name": "Mitchell",
       "pos": "G",
       "share": 10,
-      "fg": 48,
-      "att": 100,
+      "fg": 49,
+      "att": 101,
       "thin": false,
       "hot": false,
       "out": false,
@@ -611,8 +611,8 @@
       "name": "Watson",
       "pos": "G",
       "share": 0,
-      "fg": 35,
-      "att": 26,
+      "fg": 33,
+      "att": 27,
       "thin": false,
       "hot": false,
       "out": false,
@@ -624,8 +624,8 @@
       "name": "Harden",
       "pos": "G",
       "share": 0,
-      "fg": 51,
-      "att": 55,
+      "fg": 50,
+      "att": 56,
       "thin": false,
       "hot": false,
       "out": false,
@@ -635,12 +635,12 @@
     ],
     "away": [
      {
-      "playerId": 1643407,
-      "name": "Dybantsa",
-      "pos": "F",
+      "playerId": 203076,
+      "name": "Davis",
+      "pos": "F-C",
       "share": 10,
-      "fg": 61,
-      "att": 28,
+      "fg": 44,
+      "att": 27,
       "thin": false,
       "hot": false,
       "out": false,
@@ -648,12 +648,12 @@
       "fairOdds": "+996"
      },
      {
-      "playerId": 203076,
-      "name": "Davis",
-      "pos": "F-C",
+      "playerId": 1629027,
+      "name": "Young",
+      "pos": "G",
       "share": 10,
       "fg": 46,
-      "att": 26,
+      "att": 35,
       "thin": false,
       "hot": false,
       "out": false,
@@ -665,8 +665,8 @@
       "name": "Sarr",
       "pos": "C",
       "share": 10,
-      "fg": 50,
-      "att": 78,
+      "fg": 49,
+      "att": 79,
       "thin": false,
       "hot": false,
       "out": false,
@@ -674,12 +674,12 @@
       "fairOdds": "+1179"
      },
      {
-      "playerId": 1629027,
-      "name": "Young",
-      "pos": "G",
+      "playerId": 1643407,
+      "name": "Dybantsa",
+      "pos": "F",
       "share": 0,
-      "fg": 47,
-      "att": 34,
+      "fg": 59,
+      "att": 29,
       "thin": false,
       "hot": false,
       "out": false,
@@ -691,11 +691,11 @@
    "profile": {
     "home": {
      "tri": "CLE",
-     "games": 113,
+     "games": 114,
      "jumper": "Allen",
-     "jumperTipPct": 64,
-     "jumperTips": 80,
-     "teamTipPct": 67,
+     "jumperTipPct": 63,
+     "jumperTips": 81,
+     "teamTipPct": 66,
      "firstShotPct": 58,
      "firstScorePct": 61,
      "firstAttFgPct": 53,
@@ -707,7 +707,7 @@
     },
     "away": {
      "tri": "WAS",
-     "games": 114,
+     "games": 115,
      "jumper": "Sarr",
      "jumperTipPct": 41,
      "jumperTips": 56,
@@ -738,6 +738,14 @@
       "tip": true,
       "firstShotUs": true,
       "fb": "Mitchell",
+      "fbUs": true
+     },
+     {
+      "date": "2026-12-27",
+      "opp": "WAS",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Mobley",
       "fbUs": true
      },
      {
@@ -795,14 +803,6 @@
       "firstShotUs": false,
       "fb": "Santos",
       "fbUs": false
-     },
-     {
-      "date": "2026-12-03",
-      "opp": "CHI",
-      "tip": true,
-      "firstShotUs": false,
-      "fb": "Hield",
-      "fbUs": false
      }
     ],
     "away": [
@@ -820,6 +820,14 @@
       "tip": true,
       "firstShotUs": true,
       "fb": "Hart",
+      "fbUs": false
+     },
+     {
+      "date": "2026-12-27",
+      "opp": "CLE",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Mobley",
       "fbUs": false
      },
      {
@@ -877,14 +885,6 @@
       "firstShotUs": false,
       "fb": "Walsh",
       "fbUs": false
-     },
-     {
-      "date": "2026-12-12",
-      "opp": "CHA",
-      "tip": false,
-      "firstShotUs": true,
-      "fb": "Allen",
-      "fbUs": false
      }
     ]
    },
@@ -895,7 +895,7 @@
     },
     {
      "tag": "IN",
-     "text": "CLE wins parsed opening tips at 67%, WAS at 40%"
+     "text": "CLE wins parsed opening tips at 66%, WAS at 40%"
     },
     {
      "tag": "WATCH",
@@ -903,7 +903,7 @@
     },
     {
      "tag": "IN",
-     "text": "WAS concedes first baskets to opposing centers at 1.8× league rate (n=73)"
+     "text": "WAS concedes first baskets to opposing centers at 1.8× league rate (n=74)"
     },
     {
      "tag": "WATCH",
@@ -911,6 +911,23 @@
     }
    ],
    "badges": [
+    {
+     "player": "Mobley",
+     "items": [
+      {
+       "icon": "⚡",
+       "label": "Instant Offense",
+       "note": "18 first points",
+       "tier": "gold"
+      },
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "7 second-chance first points",
+       "tier": ""
+      }
+     ]
+    },
     {
      "player": "Allen",
      "items": [
@@ -924,17 +941,6 @@
        "icon": "🧹",
        "label": "Glass First",
        "note": "11 second-chance first points",
-       "tier": ""
-      }
-     ]
-    },
-    {
-     "player": "Mobley",
-     "items": [
-      {
-       "icon": "🧹",
-       "label": "Glass First",
-       "note": "6 second-chance first points",
        "tier": ""
       }
      ]
@@ -962,6 +968,10 @@
       [
        57,
        258
+      ],
+      [
+       259,
+       416
       ]
      ],
      "misses": [
@@ -981,10 +991,6 @@
     },
     "team": {
      "makes": [
-      [
-       261,
-       415
-      ],
       [
        255,
        416
@@ -1014,6 +1020,10 @@
        405
       ],
       [
+       259,
+       416
+      ],
+      [
        236,
        314
       ],
@@ -1023,18 +1033,6 @@
       ]
      ],
      "misses": [
-      [
-       308,
-       329
-      ],
-      [
-       250,
-       416
-      ],
-      [
-       398,
-       193
-      ],
       [
        187,
        400
@@ -1048,6 +1046,10 @@
        172
       ],
       [
+       148,
+       404
+      ],
+      [
        246,
        369
       ]
@@ -1058,7 +1060,7 @@
   {
    "id": "0022600448",
    "league": "nba",
-   "tipEt": "1st Qtr             ",
+   "tipEt": "2nd Qtr             ",
    "home": {
     "tri": "MIA",
     "name": "Miami Heat",
@@ -1072,7 +1074,7 @@
    "tip": {
     "homePlayer": "Adebayo",
     "awayPlayer": "Kalkbrenner",
-    "homeWinPct": 59
+    "homeWinPct": 58
    },
    "topPick": {
     "playerId": 1628389,
@@ -1084,7 +1086,7 @@
     "rank": 1,
     "share": 20,
     "verdict": null,
-    "why": "MIA controls the jump 59% here and scores the game's first point in 59% of its games; Adebayo takes 20% of its opening shots and makes 46% of his own first look."
+    "why": "MIA controls the jump 58% here and scores the game's first point in 60% of its games; Adebayo takes 20% of its opening shots and makes 46% of his own first look."
    },
    "rosters": {
     "home": [
@@ -1094,7 +1096,7 @@
       "pos": "C-F",
       "share": 20,
       "fg": 46,
-      "att": 102,
+      "att": 103,
       "thin": false,
       "hot": true,
       "out": false,
@@ -1105,9 +1107,9 @@
       "playerId": 202691,
       "name": "Thompson",
       "pos": "G-F",
-      "share": 40,
-      "fg": 33,
-      "att": 30,
+      "share": 30,
+      "fg": 35,
+      "att": 31,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1132,8 +1134,8 @@
       "name": "Larsson",
       "pos": "G",
       "share": 0,
-      "fg": 51,
-      "att": 80,
+      "fg": 52,
+      "att": 81,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1145,8 +1147,8 @@
       "name": "Antetokounmpo",
       "pos": "F",
       "share": 0,
-      "fg": 45,
-      "att": 29,
+      "fg": 47,
+      "att": 30,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1159,9 +1161,9 @@
       "playerId": 1641706,
       "name": "Miller",
       "pos": "F",
-      "share": 20,
-      "fg": 42,
-      "att": 93,
+      "share": 30,
+      "fg": 41,
+      "att": 94,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1173,8 +1175,8 @@
       "name": "Allen",
       "pos": "G",
       "share": 20,
-      "fg": 43,
-      "att": 23,
+      "fg": 42,
+      "att": 24,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1186,29 +1188,35 @@
    "profile": {
     "home": {
      "tri": "MIA",
-     "games": 113,
+     "games": 114,
      "jumper": "Adebayo",
-     "jumperTipPct": 65,
-     "jumperTips": 77,
-     "teamTipPct": 65,
-     "firstShotPct": 64,
-     "firstScorePct": 59,
-     "firstAttFgPct": 45,
+     "jumperTipPct": 64,
+     "jumperTips": 78,
+     "teamTipPct": 64,
+     "firstShotPct": 63,
+     "firstScorePct": 60,
+     "firstAttFgPct": 46,
      "fgaToFirstFg": 2.1,
-     "h2h": null
+     "h2h": {
+      "w": 0,
+      "l": 1
+     }
     },
     "away": {
      "tri": "CHA",
-     "games": 112,
+     "games": 113,
      "jumper": "Kalkbrenner",
-     "jumperTipPct": 40,
-     "jumperTips": 35,
-     "teamTipPct": 45,
-     "firstShotPct": 49,
+     "jumperTipPct": 42,
+     "jumperTips": 36,
+     "teamTipPct": 46,
+     "firstShotPct": 50,
      "firstScorePct": 46,
-     "firstAttFgPct": 51,
+     "firstAttFgPct": 50,
      "fgaToFirstFg": 2.2,
-     "h2h": null
+     "h2h": {
+      "w": 1,
+      "l": 0
+     }
     }
    },
    "last10": {
@@ -1228,6 +1236,14 @@
       "firstShotUs": false,
       "fb": "Nembhard",
       "fbUs": false
+     },
+     {
+      "date": "2026-12-27",
+      "opp": "CHA",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Larsson",
+      "fbUs": true
      },
      {
       "date": "2026-12-23",
@@ -1284,14 +1300,6 @@
       "firstShotUs": false,
       "fb": "Bridges",
       "fbUs": false
-     },
-     {
-      "date": "2026-12-03",
-      "opp": "WAS",
-      "tip": true,
-      "firstShotUs": true,
-      "fb": "Dybantsa",
-      "fbUs": false
      }
     ],
     "away": [
@@ -1309,6 +1317,14 @@
       "tip": false,
       "firstShotUs": false,
       "fb": "Barnes",
+      "fbUs": false
+     },
+     {
+      "date": "2026-12-27",
+      "opp": "MIA",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Larsson",
       "fbUs": false
      },
      {
@@ -1366,14 +1382,6 @@
       "firstShotUs": false,
       "fb": "Barnes",
       "fbUs": false
-     },
-     {
-      "date": "2026-12-12",
-      "opp": "WAS",
-      "tip": true,
-      "firstShotUs": false,
-      "fb": "Allen",
-      "fbUs": true
      }
     ]
    },
@@ -1384,7 +1392,7 @@
     },
     {
      "tag": "IN",
-     "text": "MIA wins parsed opening tips at 65%, CHA at 45%"
+     "text": "MIA wins parsed opening tips at 64%, CHA at 46%"
     },
     {
      "tag": "WATCH",
@@ -1392,23 +1400,6 @@
     }
    ],
    "badges": [
-    {
-     "player": "Thompson",
-     "items": [
-      {
-       "icon": "🎯",
-       "label": "First Look",
-       "note": "40% first-shot share",
-       "tier": "gold"
-      },
-      {
-       "icon": "🧊",
-       "label": "Cold Open",
-       "note": "<35% on own first shots",
-       "tier": "cold"
-      }
-     ]
-    },
     {
      "player": "Adebayo",
      "items": [
@@ -1436,16 +1427,23 @@
        "tier": ""
       }
      ]
+    },
+    {
+     "player": "Larsson",
+     "items": [
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "3 second-chance first points",
+       "tier": ""
+      }
+     ]
     }
    ],
    "shots": {
     "playerLabel": "Adebayo L10",
     "player": {
      "makes": [
-      [
-       189,
-       370
-      ],
       [
        256,
        404
@@ -1472,10 +1470,6 @@
     },
     "team": {
      "makes": [
-      [
-       189,
-       370
-      ],
       [
        262,
        414
@@ -1505,6 +1499,10 @@
        414
       ],
       [
+       246,
+       417
+      ],
+      [
        294,
        289
       ],
@@ -1514,14 +1512,6 @@
       ]
      ],
      "misses": [
-      [
-       487,
-       378
-      ],
-      [
-       302,
-       372
-      ],
       [
        266,
        250
@@ -1557,7 +1547,7 @@
   {
    "id": "0022600449",
    "league": "nba",
-   "tipEt": "1st Qtr             ",
+   "tipEt": "2nd Qtr             ",
    "home": {
     "tri": "NYK",
     "name": "New York Knicks",
@@ -1583,7 +1573,7 @@
     "rank": 1,
     "share": 30,
     "verdict": null,
-    "why": "NYK controls the jump 51% here and scores the game's first point in 60% of its games; Brunson takes 30% of its opening shots and makes 47% of his own first look."
+    "why": "NYK controls the jump 51% here and scores the game's first point in 61% of its games; Brunson takes 30% of its opening shots and makes 47% of his own first look."
    },
    "rosters": {
     "home": [
@@ -1593,7 +1583,7 @@
       "pos": "G",
       "share": 30,
       "fg": 47,
-      "att": 104,
+      "att": 105,
       "thin": false,
       "hot": true,
       "out": false,
@@ -1601,12 +1591,12 @@
       "fairOdds": "+582"
      },
      {
-      "playerId": 1629013,
-      "name": "Shamet",
-      "pos": "G",
-      "share": 20,
-      "fg": 54,
-      "att": 68,
+      "playerId": 1628969,
+      "name": "Bridges",
+      "pos": "G-F",
+      "share": 10,
+      "fg": 57,
+      "att": 109,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1614,12 +1604,12 @@
       "fairOdds": "+844"
      },
      {
-      "playerId": 1628969,
-      "name": "Bridges",
-      "pos": "G-F",
+      "playerId": 1629013,
+      "name": "Shamet",
+      "pos": "G",
       "share": 10,
-      "fg": 56,
-      "att": 108,
+      "fg": 54,
+      "att": 69,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1632,7 +1622,7 @@
       "pos": "C-F",
       "share": 0,
       "fg": 48,
-      "att": 98,
+      "att": 99,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1672,8 +1662,8 @@
       "name": "Wolf",
       "pos": "F",
       "share": 10,
-      "fg": 30,
-      "att": 64,
+      "fg": 31,
+      "att": 65,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1685,8 +1675,8 @@
       "name": "Randle",
       "pos": "F-C",
       "share": 10,
-      "fg": 39,
-      "att": 31,
+      "fg": 38,
+      "att": 32,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1698,8 +1688,8 @@
       "name": "Sharpe",
       "pos": "C",
       "share": 0,
-      "fg": 51,
-      "att": 82,
+      "fg": 52,
+      "att": 83,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1711,8 +1701,8 @@
       "name": "Brown Jr.",
       "pos": "G",
       "share": 0,
-      "fg": 38,
-      "att": 24,
+      "fg": 40,
+      "att": 25,
       "thin": false,
       "hot": false,
       "out": false,
@@ -1724,33 +1714,33 @@
    "profile": {
     "home": {
      "tri": "NYK",
-     "games": 113,
+     "games": 114,
      "jumper": "Towns",
-     "jumperTipPct": 47,
-     "jumperTips": 88,
-     "teamTipPct": 52,
-     "firstShotPct": 58,
-     "firstScorePct": 60,
+     "jumperTipPct": 46,
+     "jumperTips": 89,
+     "teamTipPct": 51,
+     "firstShotPct": 57,
+     "firstScorePct": 61,
      "firstAttFgPct": 48,
      "fgaToFirstFg": 2.1,
      "h2h": {
       "w": 1,
-      "l": 0
+      "l": 1
      }
     },
     "away": {
      "tri": "BKN",
-     "games": 113,
+     "games": 114,
      "jumper": "Sharpe",
-     "jumperTipPct": 35,
-     "jumperTips": 37,
+     "jumperTipPct": 37,
+     "jumperTips": 38,
      "teamTipPct": 50,
-     "firstShotPct": 52,
-     "firstScorePct": 41,
+     "firstShotPct": 53,
+     "firstScorePct": 40,
      "firstAttFgPct": 46,
-     "fgaToFirstFg": 2.3,
+     "fgaToFirstFg": 2.4,
      "h2h": {
-      "w": 0,
+      "w": 1,
       "l": 1
      }
     }
@@ -1771,6 +1761,14 @@
       "tip": false,
       "firstShotUs": false,
       "fb": "Hart",
+      "fbUs": true
+     },
+     {
+      "date": "2026-12-27",
+      "opp": "BKN",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Bridges",
       "fbUs": true
      },
      {
@@ -1828,14 +1826,6 @@
       "firstShotUs": true,
       "fb": "Brunson",
       "fbUs": true
-     },
-     {
-      "date": "2026-12-01",
-      "opp": "CHI",
-      "tip": true,
-      "firstShotUs": true,
-      "fb": "Buzelis",
-      "fbUs": false
      }
     ],
     "away": [
@@ -1854,6 +1844,14 @@
       "firstShotUs": false,
       "fb": "Porter Jr.",
       "fbUs": true
+     },
+     {
+      "date": "2026-12-27",
+      "opp": "NYK",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Bridges",
+      "fbUs": false
      },
      {
       "date": "2026-12-26",
@@ -1910,14 +1908,6 @@
       "firstShotUs": true,
       "fb": "Clowney",
       "fbUs": true
-     },
-     {
-      "date": "2026-12-13",
-      "opp": "BOS",
-      "tip": true,
-      "firstShotUs": true,
-      "fb": "Harper Jr.",
-      "fbUs": false
      }
     ]
    },
@@ -1928,11 +1918,11 @@
     },
     {
      "tag": "IN",
-     "text": "NYK wins parsed opening tips at 52%, BKN at 50%"
+     "text": "NYK wins parsed opening tips at 51%, BKN at 50%"
     },
     {
      "tag": "WATCH",
-     "text": "BKN concedes first baskets to opposing centers at 1.4× league rate (n=67)"
+     "text": "BKN concedes first baskets to opposing centers at 1.4× league rate (n=68)"
     },
     {
      "tag": "WATCH",
@@ -1980,7 +1970,7 @@
       {
        "icon": "🧹",
        "label": "Glass First",
-       "note": "4 second-chance first points",
+       "note": "5 second-chance first points",
        "tier": ""
       }
      ]
@@ -1990,10 +1980,6 @@
     "playerLabel": "Brunson L10",
     "player": {
      "makes": [
-      [
-       247,
-       406
-      ],
       [
        163,
        274
@@ -2012,10 +1998,6 @@
     },
     "team": {
      "makes": [
-      [
-       247,
-       406
-      ],
       [
        163,
        274
@@ -2045,6 +2027,10 @@
        237
       ],
       [
+       197,
+       432
+      ],
+      [
        136,
        164
       ],
@@ -2054,10 +2040,6 @@
       ]
      ],
      "misses": [
-      [
-       128,
-       176
-      ],
       [
        250,
        384
@@ -2085,7 +2067,7 @@
   {
    "id": "0022600450",
    "league": "nba",
-   "tipEt": "1st Qtr             ",
+   "tipEt": "2nd Qtr             ",
    "home": {
     "tri": "ORL",
     "name": "Orlando Magic",
@@ -2111,7 +2093,7 @@
     "rank": 1,
     "share": 20,
     "verdict": null,
-    "why": "ORL controls the jump 67% here and scores the game's first point in 55% of its games; Bane takes 20% of its opening shots and makes 58% of his own first look."
+    "why": "ORL controls the jump 67% here and scores the game's first point in 56% of its games; Bane takes 20% of its opening shots and makes 59% of his own first look."
    },
    "rosters": {
     "home": [
@@ -2120,8 +2102,8 @@
       "name": "Bane",
       "pos": "G",
       "share": 20,
-      "fg": 58,
-      "att": 108,
+      "fg": 59,
+      "att": 109,
       "thin": false,
       "hot": true,
       "out": false,
@@ -2133,8 +2115,8 @@
       "name": "Carter Jr.",
       "pos": "C-F",
       "share": 0,
-      "fg": 49,
-      "att": 99,
+      "fg": 50,
+      "att": 100,
       "thin": false,
       "hot": false,
       "out": false,
@@ -2145,14 +2127,14 @@
       "playerId": 1630591,
       "name": "Suggs",
       "pos": "G",
-      "share": 10,
-      "fg": 38,
-      "att": 78,
+      "share": 0,
+      "fg": 39,
+      "att": 79,
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 3,
-      "fairOdds": "+844"
+      "rank": 5,
+      "fairOdds": "+1129"
      }
     ],
     "away": [
@@ -2160,9 +2142,22 @@
       "playerId": 1642276,
       "name": "Ware",
       "pos": "C",
-      "share": 20,
-      "fg": 38,
-      "att": 29,
+      "share": 30,
+      "fg": 37,
+      "att": 30,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 3,
+      "fairOdds": "+844"
+     },
+     {
+      "playerId": 1631157,
+      "name": "Rollins",
+      "pos": "G",
+      "share": 10,
+      "fg": 40,
+      "att": 99,
       "thin": false,
       "hot": false,
       "out": false,
@@ -2170,25 +2165,12 @@
       "fairOdds": "+996"
      },
      {
-      "playerId": 1631157,
-      "name": "Rollins",
-      "pos": "G",
-      "share": 10,
-      "fg": 41,
-      "att": 98,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 5,
-      "fairOdds": "+1129"
-     },
-     {
       "playerId": 1629639,
       "name": "Herro",
       "pos": "G",
       "share": 10,
-      "fg": 38,
-      "att": 26,
+      "fg": 37,
+      "att": 27,
       "thin": false,
       "hot": false,
       "out": false,
@@ -2200,15 +2182,15 @@
    "profile": {
     "home": {
      "tri": "ORL",
-     "games": 112,
+     "games": 113,
      "jumper": "Carter Jr.",
      "jumperTipPct": 66,
-     "jumperTips": 104,
-     "teamTipPct": 70,
+     "jumperTips": 105,
+     "teamTipPct": 69,
      "firstShotPct": 58,
-     "firstScorePct": 55,
+     "firstScorePct": 56,
      "firstAttFgPct": 54,
-     "fgaToFirstFg": 2.1,
+     "fgaToFirstFg": 2.0,
      "h2h": {
       "w": 3,
       "l": 1
@@ -2216,13 +2198,13 @@
     },
     "away": {
      "tri": "MIL",
-     "games": 114,
+     "games": 115,
      "jumper": "Turner",
      "jumperTipPct": 25,
      "jumperTips": 85,
-     "teamTipPct": 34,
+     "teamTipPct": 35,
      "firstShotPct": 38,
-     "firstScorePct": 44,
+     "firstScorePct": 43,
      "firstAttFgPct": 43,
      "fgaToFirstFg": 2.2,
      "h2h": {
@@ -2248,6 +2230,14 @@
       "firstShotUs": false,
       "fb": "Mitchell",
       "fbUs": false
+     },
+     {
+      "date": "2026-12-27",
+      "opp": "MIL",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Suggs",
+      "fbUs": true
      },
      {
       "date": "2026-12-26",
@@ -2304,14 +2294,6 @@
       "firstShotUs": true,
       "fb": "Bitadze",
       "fbUs": true
-     },
-     {
-      "date": "2026-12-12",
-      "opp": "PHI",
-      "tip": true,
-      "firstShotUs": true,
-      "fb": "Suggs",
-      "fbUs": true
      }
     ],
     "away": [
@@ -2330,6 +2312,14 @@
       "firstShotUs": false,
       "fb": "Herro",
       "fbUs": true
+     },
+     {
+      "date": "2026-12-27",
+      "opp": "ORL",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Suggs",
+      "fbUs": false
      },
      {
       "date": "2026-12-23",
@@ -2386,14 +2376,6 @@
       "firstShotUs": true,
       "fb": "Rollins",
       "fbUs": true
-     },
-     {
-      "date": "2026-12-02",
-      "opp": "NYK",
-      "tip": false,
-      "firstShotUs": false,
-      "fb": "Brunson",
-      "fbUs": false
      }
     ]
    },
@@ -2404,11 +2386,11 @@
     },
     {
      "tag": "IN",
-     "text": "ORL wins parsed opening tips at 70%, MIL at 34%"
+     "text": "ORL wins parsed opening tips at 69%, MIL at 35%"
     },
     {
      "tag": "WATCH",
-     "text": "J. Suggs has 6 second-chance first baskets — putback pathway"
+     "text": "J. Suggs has 7 second-chance first baskets — putback pathway"
     }
    ],
    "badges": [
@@ -2424,17 +2406,6 @@
      ]
     },
     {
-     "player": "Suggs",
-     "items": [
-      {
-       "icon": "🧹",
-       "label": "Glass First",
-       "note": "6 second-chance first points",
-       "tier": ""
-      }
-     ]
-    },
-    {
      "player": "Carter Jr.",
      "items": [
       {
@@ -2442,6 +2413,17 @@
        "label": "Tip Titan",
        "note": "66% jump wins",
        "tier": "gold"
+      }
+     ]
+    },
+    {
+     "player": "Suggs",
+     "items": [
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "7 second-chance first points",
+       "tier": ""
       }
      ]
     }
@@ -2477,10 +2459,6 @@
     "team": {
      "makes": [
       [
-       8,
-       451
-      ],
-      [
        250,
        414
       ],
@@ -2507,6 +2485,10 @@
       [
        153,
        181
+      ],
+      [
+       316,
+       360
       ],
       [
        258,
@@ -2553,7 +2535,7 @@
   {
    "id": "0022600451",
    "league": "nba",
-   "tipEt": "1st Qtr             ",
+   "tipEt": "Halftime            ",
    "home": {
     "tri": "SAC",
     "name": "Sacramento Kings",
@@ -2579,7 +2561,7 @@
     "rank": 1,
     "share": 30,
     "verdict": null,
-    "why": "UTA controls the jump 53% here and scores the game's first point in 52% of its games; Markkanen takes 30% of its opening shots and makes 47% of his own first look."
+    "why": "UTA controls the jump 53% here and scores the game's first point in 51% of its games; Markkanen takes 30% of its opening shots and makes 46% of his own first look."
    },
    "rosters": {
     "home": [
@@ -2589,7 +2571,7 @@
       "pos": "F-C",
       "share": 20,
       "fg": 67,
-      "att": 42,
+      "att": 43,
       "thin": false,
       "hot": false,
       "out": false,
@@ -2600,22 +2582,22 @@
       "playerId": 1629631,
       "name": "Hunter",
       "pos": "F-G",
-      "share": 0,
-      "fg": 41,
-      "att": 29,
+      "share": 10,
+      "fg": 43,
+      "att": 30,
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 5,
-      "fairOdds": "+1129"
+      "rank": 3,
+      "fairOdds": "+844"
      },
      {
       "playerId": 1643411,
       "name": "Acuff Jr.",
       "pos": "G",
       "share": 0,
-      "fg": 43,
-      "att": 28,
+      "fg": 45,
+      "att": 29,
       "thin": false,
       "hot": false,
       "out": false,
@@ -2629,8 +2611,8 @@
       "name": "Markkanen",
       "pos": "F-C",
       "share": 30,
-      "fg": 47,
-      "att": 58,
+      "fg": 46,
+      "att": 59,
       "thin": false,
       "hot": true,
       "out": false,
@@ -2643,51 +2625,51 @@
       "pos": "F",
       "share": 10,
       "fg": 32,
-      "att": 102,
+      "att": 103,
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 3,
-      "fairOdds": "+844"
+      "rank": 4,
+      "fairOdds": "+996"
      },
      {
       "playerId": 1641718,
       "name": "George",
       "pos": "G",
       "share": 0,
-      "fg": 46,
-      "att": 85,
+      "fg": 47,
+      "att": 86,
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 4,
-      "fairOdds": "+996"
+      "rank": 5,
+      "fairOdds": "+1129"
      }
     ]
    },
    "profile": {
     "home": {
      "tri": "SAC",
-     "games": 111,
+     "games": 112,
      "jumper": "Raynaud",
      "jumperTipPct": 62,
      "jumperTips": 53,
      "teamTipPct": 48,
      "firstShotPct": 47,
-     "firstScorePct": 44,
-     "firstAttFgPct": 43,
+     "firstScorePct": 45,
+     "firstAttFgPct": 44,
      "fgaToFirstFg": 2.1,
      "h2h": null
     },
     "away": {
      "tri": "UTA",
-     "games": 114,
+     "games": 115,
      "jumper": "Filipowski",
      "jumperTipPct": 37,
      "jumperTips": 27,
      "teamTipPct": 54,
-     "firstShotPct": 53,
-     "firstScorePct": 52,
+     "firstShotPct": 52,
+     "firstScorePct": 51,
      "firstAttFgPct": 36,
      "fgaToFirstFg": 2.6,
      "h2h": null
@@ -2710,6 +2692,14 @@
       "firstShotUs": false,
       "fb": "Jokić",
       "fbUs": false
+     },
+     {
+      "date": "2026-12-27",
+      "opp": "UTA",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Hunter",
+      "fbUs": true
      },
      {
       "date": "2026-12-23",
@@ -2766,14 +2756,6 @@
       "firstShotUs": true,
       "fb": "Bridges",
       "fbUs": false
-     },
-     {
-      "date": "2026-11-30",
-      "opp": "NOP",
-      "tip": false,
-      "firstShotUs": false,
-      "fb": "Achiuwa",
-      "fbUs": true
      }
     ],
     "away": [
@@ -2791,6 +2773,14 @@
       "tip": null,
       "firstShotUs": true,
       "fb": "Herro",
+      "fbUs": false
+     },
+     {
+      "date": "2026-12-27",
+      "opp": "SAC",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Hunter",
       "fbUs": false
      },
      {
@@ -2848,14 +2838,6 @@
       "firstShotUs": false,
       "fb": "Braun",
       "fbUs": false
-     },
-     {
-      "date": "2026-12-03",
-      "opp": "POR",
-      "tip": true,
-      "firstShotUs": false,
-      "fb": "Camara",
-      "fbUs": false
      }
     ]
    },
@@ -2892,7 +2874,7 @@
      ]
     },
     {
-     "player": "Achiuwa",
+     "player": "Hunter",
      "items": [
       {
        "icon": "🧹",
@@ -2903,7 +2885,7 @@
      ]
     },
     {
-     "player": "Hunter",
+     "player": "Achiuwa",
      "items": [
       {
        "icon": "🧹",
@@ -2933,6 +2915,10 @@
       [
        258,
        411
+      ],
+      [
+       253,
+       409
       ]
      ],
      "misses": [
@@ -2951,15 +2937,15 @@
       [
        436,
        234
+      ],
+      [
+       222,
+       413
       ]
      ]
     },
     "team": {
      "makes": [
-      [
-       90,
-       217
-      ],
       [
        223,
        411
@@ -2989,6 +2975,10 @@
        387
       ],
       [
+       253,
+       409
+      ],
+      [
        185,
        282
       ],
@@ -2998,18 +2988,6 @@
       ]
      ],
      "misses": [
-      [
-       407,
-       221
-      ],
-      [
-       295,
-       356
-      ],
-      [
-       9,
-       374
-      ],
       [
        20,
        398
@@ -3053,6 +3031,10 @@
       [
        325,
        309
+      ],
+      [
+       222,
+       413
       ],
       [
        395,
@@ -5199,8 +5181,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 6,
-      "fairOdds": "+1179"
+      "rank": 7,
+      "fairOdds": "+1670"
      }
     ],
     "away": [
@@ -5242,6 +5224,19 @@
       "out": false,
       "rank": 3,
       "fairOdds": "+844"
+     },
+     {
+      "playerId": 203954,
+      "name": "Embiid",
+      "pos": "C-F",
+      "share": 0,
+      "fg": 51,
+      "att": 59,
+      "thin": false,
+      "hot": false,
+      "out": false,
+      "rank": 6,
+      "fairOdds": "+1179"
      }
     ]
    },
@@ -5640,8 +5635,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 7,
-      "fairOdds": "+1670"
+      "rank": 6,
+      "fairOdds": "+1179"
      },
      {
       "playerId": 1631117,
@@ -5653,7 +5648,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 8,
+      "rank": 7,
       "fairOdds": "+1670"
      },
      {
@@ -5666,8 +5661,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 10,
-      "fairOdds": "+5028"
+      "rank": 9,
+      "fairOdds": "+1670"
      }
     ],
     "away": [
@@ -5698,19 +5693,6 @@
       "fairOdds": "+996"
      },
      {
-      "playerId": 1631200,
-      "name": "Murray",
-      "pos": "F",
-      "share": 10,
-      "fg": 50,
-      "att": 18,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 5,
-      "fairOdds": "+1129"
-     },
-     {
       "playerId": 1642377,
       "name": "Wells",
       "pos": "F",
@@ -5720,8 +5702,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 6,
-      "fairOdds": "+1179"
+      "rank": 5,
+      "fairOdds": "+1129"
      },
      {
       "playerId": 1642285,
@@ -5733,7 +5715,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 9,
+      "rank": 8,
       "fairOdds": "+1670"
      }
     ]

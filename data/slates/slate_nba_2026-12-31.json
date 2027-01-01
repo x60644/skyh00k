@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T00:02:14Z",
+ "generated": "2027-01-01T02:32:03Z",
  "date": "2026-12-31",
  "league": "nba",
  "games": [
@@ -2198,7 +2198,7 @@
   {
    "id": "0022600481",
    "league": "nba",
-   "tipEt": "4th Qtr             ",
+   "tipEt": "Final",
    "home": {
     "tri": "MIN",
     "name": "Minnesota Timberwolves",
@@ -2688,7 +2688,7 @@
   {
    "id": "0022600482",
    "league": "nba",
-   "tipEt": "6:00 pm ET",
+   "tipEt": "Final",
    "home": {
     "tri": "SAC",
     "name": "Sacramento Kings",
@@ -2705,16 +2705,16 @@
     "homeWinPct": 49
    },
    "topPick": {
-    "playerId": 1627734,
-    "name": "Sabonis",
+    "playerId": 203944,
+    "name": "Randle",
     "pos": "F-C",
-    "side": "home",
+    "side": "away",
     "bookOdds": null,
     "fairOdds": "+563",
     "rank": 1,
     "share": 20,
     "verdict": null,
-    "why": "SAC controls the jump 49% here and scores the game's first point in 44% of its games; Sabonis takes 20% of its opening shots and makes 66% of his own first look."
+    "why": "BKN controls the jump 51% here and scores the game's first point in 40% of its games; Randle takes 20% of its opening shots and makes 35% of his own first look."
    },
    "rosters": {
     "home": [
@@ -2722,22 +2722,22 @@
       "playerId": 1627734,
       "name": "Sabonis",
       "pos": "F-C",
-      "share": 20,
-      "fg": 66,
-      "att": 44,
+      "share": 10,
+      "fg": 67,
+      "att": 45,
       "thin": false,
-      "hot": true,
+      "hot": false,
       "out": false,
-      "rank": 1,
-      "fairOdds": "+563"
+      "rank": 3,
+      "fairOdds": "+829"
      },
      {
       "playerId": 1643411,
       "name": "Acuff Jr.",
       "pos": "G",
       "share": 0,
-      "fg": 43,
-      "att": 30,
+      "fg": 45,
+      "att": 31,
       "thin": false,
       "hot": false,
       "out": false,
@@ -2749,8 +2749,8 @@
       "name": "Murray",
       "pos": "F",
       "share": 0,
-      "fg": 51,
-      "att": 39,
+      "fg": 50,
+      "att": 40,
       "thin": false,
       "hot": false,
       "out": false,
@@ -2759,6 +2759,19 @@
      }
     ],
     "away": [
+     {
+      "playerId": 203944,
+      "name": "Randle",
+      "pos": "F-C",
+      "share": 20,
+      "fg": 35,
+      "att": 34,
+      "thin": false,
+      "hot": true,
+      "out": false,
+      "rank": 1,
+      "fairOdds": "+563"
+     },
      {
       "playerId": 1629008,
       "name": "Porter Jr.",
@@ -2777,21 +2790,8 @@
       "name": "Wolf",
       "pos": "F",
       "share": 10,
-      "fg": 30,
-      "att": 66,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 3,
-      "fairOdds": "+829"
-     },
-     {
-      "playerId": 203944,
-      "name": "Randle",
-      "pos": "F-C",
-      "share": 10,
-      "fg": 36,
-      "att": 33,
+      "fg": 31,
+      "att": 67,
       "thin": false,
       "hot": false,
       "out": false,
@@ -2804,7 +2804,7 @@
       "pos": "C",
       "share": 0,
       "fg": 51,
-      "att": 84,
+      "att": 85,
       "thin": false,
       "hot": false,
       "out": false,
@@ -2816,8 +2816,8 @@
       "name": "Brown Jr.",
       "pos": "G",
       "share": 0,
-      "fg": 38,
-      "att": 26,
+      "fg": 37,
+      "att": 27,
       "thin": false,
       "hot": false,
       "out": false,
@@ -2829,23 +2829,23 @@
    "profile": {
     "home": {
      "tri": "SAC",
-     "games": 113,
+     "games": 114,
      "jumper": "Raynaud",
      "jumperTipPct": 62,
      "jumperTips": 53,
-     "teamTipPct": 48,
-     "firstShotPct": 48,
-     "firstScorePct": 44,
-     "firstAttFgPct": 43,
+     "teamTipPct": 47,
+     "firstShotPct": 47,
+     "firstScorePct": 45,
+     "firstAttFgPct": 44,
      "fgaToFirstFg": 2.1,
      "h2h": null
     },
     "away": {
      "tri": "BKN",
-     "games": 115,
+     "games": 116,
      "jumper": "Sharpe",
-     "jumperTipPct": 36,
-     "jumperTips": 39,
+     "jumperTipPct": 38,
+     "jumperTips": 40,
      "teamTipPct": 50,
      "firstShotPct": 53,
      "firstScorePct": 40,
@@ -2871,6 +2871,14 @@
       "firstShotUs": false,
       "fb": "Jokić",
       "fbUs": false
+     },
+     {
+      "date": "2026-12-31",
+      "opp": "BKN",
+      "tip": false,
+      "firstShotUs": false,
+      "fb": "Sabonis",
+      "fbUs": true
      },
      {
       "date": "2026-12-29",
@@ -2927,14 +2935,6 @@
       "firstShotUs": false,
       "fb": "Mara",
       "fbUs": false
-     },
-     {
-      "date": "2026-12-13",
-      "opp": "NOP",
-      "tip": true,
-      "firstShotUs": true,
-      "fb": "Hunter",
-      "fbUs": true
      }
     ],
     "away": [
@@ -2953,6 +2953,14 @@
       "firstShotUs": false,
       "fb": "Porter Jr.",
       "fbUs": true
+     },
+     {
+      "date": "2026-12-31",
+      "opp": "SAC",
+      "tip": true,
+      "firstShotUs": true,
+      "fb": "Sabonis",
+      "fbUs": false
      },
      {
       "date": "2026-12-29",
@@ -3009,29 +3017,21 @@
       "firstShotUs": true,
       "fb": "Bitadze",
       "fbUs": false
-     },
-     {
-      "date": "2026-12-16",
-      "opp": "DAL",
-      "tip": false,
-      "firstShotUs": false,
-      "fb": "Flagg",
-      "fbUs": false
      }
     ]
    },
    "callouts": [
     {
      "tag": "IN",
-     "text": "D. Sabonis takes 20% of SAC first shots over the last 10 games"
+     "text": "J. Randle takes 20% of BKN first shots over the last 10 games"
     },
     {
      "tag": "IN",
-     "text": "SAC wins parsed opening tips at 48%, BKN at 50%"
+     "text": "SAC wins parsed opening tips at 47%, BKN at 50%"
     },
     {
      "tag": "WATCH",
-     "text": "BKN concedes first baskets to opposing centers at 1.3× league rate (n=69)"
+     "text": "BKN concedes first baskets to opposing centers at 1.3× league rate (n=70)"
     },
     {
      "tag": "WATCH",
@@ -3039,6 +3039,17 @@
     }
    ],
    "badges": [
+    {
+     "player": "Sabonis",
+     "items": [
+      {
+       "icon": "🧹",
+       "label": "Glass First",
+       "note": "3 second-chance first points",
+       "tier": ""
+      }
+     ]
+    },
     {
      "player": "Hunter",
      "items": [
@@ -3060,162 +3071,175 @@
        "tier": ""
       }
      ]
-    },
-    {
-     "player": "Clifford",
-     "items": [
-      {
-       "icon": "🧊",
-       "label": "Cold Open",
-       "note": "<35% on own first shots",
-       "tier": "cold"
-      }
-     ]
     }
    ],
    "shots": {
-    "playerLabel": "Sabonis L10",
+    "playerLabel": "Randle L10",
     "player": {
      "makes": [
       [
-       250,
-       416
+       105,
+       223
       ],
       [
-       227,
-       403
+       314,
+       352
+      ],
+      [
+       251,
+       412
+      ],
+      [
+       254,
+       289
       ]
      ],
      "misses": [
       [
-       245,
-       374
-      ],
-      [
-       164,
-       392
-      ],
-      [
-       250,
-       416
-      ],
-      [
-       219,
-       401
+       290,
+       286
       ],
       [
        324,
-       365
+       345
       ],
       [
-       229,
-       394
+       260,
+       324
+      ],
+      [
+       381,
+       349
+      ],
+      [
+       248,
+       395
       ]
      ]
     },
     "team": {
      "makes": [
       [
-       34,
-       282
+       134,
+       280
       ],
       [
-       324,
-       294
+       105,
+       223
       ],
       [
-       264,
-       371
+       314,
+       352
       ],
       [
-       311,
-       290
-      ],
-      [
-       302,
-       317
-      ],
-      [
-       250,
-       416
-      ],
-      [
-       429,
+       397,
        217
       ],
       [
-       227,
-       403
+       167,
+       180
       ],
       [
-       56,
-       244
+       251,
+       412
       ],
       [
-       139,
-       355
+       426,
+       221
+      ],
+      [
+       254,
+       289
+      ],
+      [
+       245,
+       412
+      ],
+      [
+       352,
+       184
       ]
      ],
      "misses": [
       [
-       245,
-       374
+       290,
+       286
       ],
       [
-       482,
-       439
+       13,
+       384
       ],
       [
-       12,
-       442
+       396,
+       217
       ],
       [
-       274,
-       415
+       483,
+       418
       ],
       [
-       164,
-       392
+       22,
+       457
       ],
       [
-       270,
-       419
-      ],
-      [
-       250,
-       416
-      ],
-      [
-       492,
-       372
-      ],
-      [
-       219,
-       401
-      ],
-      [
-       229,
-       412
+       121,
+       191
       ],
       [
        324,
-       365
+       345
       ],
       [
-       229,
-       394
+       267,
+       392
       ],
       [
-       218,
-       378
+       260,
+       324
       ],
       [
-       226,
-       408
+       145,
+       380
       ],
       [
-       211,
-       411
+       381,
+       349
+      ],
+      [
+       450,
+       246
+      ],
+      [
+       221,
+       346
+      ],
+      [
+       228,
+       412
+      ],
+      [
+       248,
+       395
+      ],
+      [
+       209,
+       393
+      ],
+      [
+       358,
+       293
+      ],
+      [
+       482,
+       333
+      ],
+      [
+       484,
+       370
+      ],
+      [
+       101,
+       222
       ]
      ]
     }
@@ -3224,7 +3248,7 @@
   {
    "id": "0022600483",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "1st Qtr             ",
    "home": {
     "tri": "NOP",
     "name": "New Orleans Pelicans",
@@ -3268,19 +3292,6 @@
       "fairOdds": "+563"
      },
      {
-      "playerId": 1630529,
-      "name": "Jones",
-      "pos": "F",
-      "share": 10,
-      "fg": 44,
-      "att": 80,
-      "thin": false,
-      "hot": false,
-      "out": false,
-      "rank": 3,
-      "fairOdds": "+829"
-     },
-     {
       "playerId": 1642847,
       "name": "Fears",
       "pos": "G",
@@ -3290,7 +3301,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 6,
+      "rank": 5,
       "fairOdds": "+1150"
      },
      {
@@ -3303,8 +3314,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 7,
-      "fairOdds": "+1673"
+      "rank": 6,
+      "fairOdds": "+1150"
      }
     ],
     "away": [
@@ -3331,8 +3342,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 4,
-      "fairOdds": "+1021"
+      "rank": 3,
+      "fairOdds": "+829"
      },
      {
       "playerId": 1629656,
@@ -3344,8 +3355,8 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 5,
-      "fairOdds": "+1150"
+      "rank": 4,
+      "fairOdds": "+1021"
      },
      {
       "playerId": 1629680,
@@ -3357,7 +3368,7 @@
       "thin": false,
       "hot": false,
       "out": false,
-      "rank": 8,
+      "rank": 7,
       "fairOdds": "+1673"
      }
     ]
@@ -3752,7 +3763,7 @@
   {
    "id": "0022600484",
    "league": "nba",
-   "tipEt": "8:00 pm ET",
+   "tipEt": "1st Qtr             ",
    "home": {
     "tri": "OKC",
     "name": "Oklahoma City Thunder",
